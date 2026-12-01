@@ -14,24 +14,24 @@ x install nix
 
 ## Code insight
 
-Total: **177,117** lines of code across **2127** files in the top 5 languages.
+Total: **177,600** lines of code across **2131** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Cpp | 105,655 | 10,804 | 19,424 | 519 |
-| CppHeader | 24,382 | 14,175 | 7,666 | 357 |
-| Nix | 17,864 | 2,043 | 2,542 | 755 |
+| Cpp | 105,882 | 10,836 | 19,442 | 520 |
+| CppHeader | 24,615 | 14,322 | 7,682 | 358 |
+| Nix | 17,884 | 2,051 | 2,543 | 757 |
 | Sh | 13,478 | 3,136 | 4,003 | 300 |
 | Json | 4,866 | 0 | 0 | 196 |
 
 ## OpenSSF Scorecard
 
-Overall score: **6.6 / 10**
+Overall score: **6.4 / 10**
 
 Lowest-scoring checks:
 
-- **Dangerous-Workflow** (0/10) — dangerous workflow patterns detected
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+- **Dangerous-Workflow** (0/10) — dangerous workflow patterns detected
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 
 ## Source
@@ -42,22 +42,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 18,104 · **Forks**: 2,094 · **Open issues**: 7,398 · **Contributors**: 918
+- **Stars**: 18,107 · **Forks**: 2,097 · **Open issues**: 7,402 · **Contributors**: 918
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 7083 · **Open PRs**: 620 · **Closed issues**: 4940 · **Open issues**: 2458 · **Commits**: 25040
+- **Releases**: 0 · **Merged PRs**: 7091 · **Open PRs**: 619 · **Closed issues**: 4944 · **Open issues**: 2458 · **Commits**: 25073
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 87 | 52 | 7 | 31 | 220 |
-| last60d | 2026-10-01 | 0 | 179 | 105 | 24 | 57 | 484 |
-| 90d | 2026-09-01 | 0 | 237 | 140 | 35 | 79 | 659 |
-| last180d | 2026-06-03 | 0 | 491 | 188 | 88 | 148 | 1229 |
-| 360d | 2025-12-05 | 0 | 1231 | 354 | 199 | 273 | 2802 |
-| last720d | 2024-12-10 | 0 | 2882 | 451 | 527 | 585 | 6100 |
+| 30d | 2026-11-01 | 0 | 89 | 50 | 8 | 32 | 247 |
+| last60d | 2026-10-02 | 0 | 186 | 103 | 24 | 55 | 517 |
+| 90d | 2026-09-02 | 0 | 242 | 139 | 38 | 78 | 692 |
+| last180d | 2026-06-04 | 0 | 497 | 187 | 88 | 146 | 1262 |
+| 360d | 2025-12-06 | 0 | 1237 | 352 | 203 | 272 | 2836 |
+| last720d | 2024-12-11 | 0 | 2889 | 450 | 530 | 585 | 6128 |
 
 ## Improve this data
 
@@ -68,4 +68,4 @@ Install metadata for nix lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T09:48:48Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T19:00:04Z._
