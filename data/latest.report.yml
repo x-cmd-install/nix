@@ -2,30 +2,30 @@ about:
   description: "Nix, the purely functional package manager"
   license: LGPL-2.1
   homepage: https://nixos.org/
-  head: e4ca1f8
+  head: 24e2b64
   archived: false
   latestVersion: ""
   latestRelease: ""
   latestPrerelease: ""
-  collectedAt: 2026-12-01T18:59:24Z
+  collectedAt: 2026-12-02T23:43:41Z
 timeline:
   created: 2012-02-08
-  lastCommit: 2026-12-01
+  lastCommit: 2026-12-02
   lastVersion: 
   lastRelease: 
   lastPrerelease: 
 popularity:
-  star: 18107
+  star: 18111
   watcher: 130
   fork: 2097
   release: 0
   contributor: 918
-  pullRequest: 9337
+  pullRequest: 9341
   issue: 7402
 language:
-  C++: 5980333
-  Shell: 698524
-  Nix: 556153
+  C++: 5982240
+  Shell: 699083
+  Nix: 557103
   Meson: 136849
   C: 88783
   Python: 21435
@@ -36,86 +36,86 @@ language:
   Emacs Lisp: 598
   Hack: 382
   Ruby: 175
-totalBytes: 7531919
+totalBytes: 7535335
 recent:
   last30d:
-    since: 2026-11-01
+    since: 2026-11-02
     release: 0
-    mergedPR: 89
-    openPR: 50
+    mergedPR: 91
+    openPR: 48
     closedIssue: 8
-    openIssue: 32
-    commit: 247
+    openIssue: 31
+    commit: 252
   last60d:
-    since: 2026-10-02
+    since: 2026-10-03
     release: 0
-    mergedPR: 186
-    openPR: 103
-    closedIssue: 24
-    openIssue: 55
-    commit: 517
+    mergedPR: 187
+    openPR: 102
+    closedIssue: 23
+    openIssue: 54
+    commit: 523
   last90d:
-    since: 2026-09-02
+    since: 2026-09-03
     release: 0
-    mergedPR: 242
-    openPR: 139
-    closedIssue: 38
+    mergedPR: 245
+    openPR: 137
+    closedIssue: 37
     openIssue: 78
-    commit: 692
+    commit: 698
   last180d:
-    since: 2026-06-04
+    since: 2026-06-05
     release: 0
-    mergedPR: 497
-    openPR: 187
-    closedIssue: 88
-    openIssue: 146
-    commit: 1262
+    mergedPR: 499
+    openPR: 184
+    closedIssue: 86
+    openIssue: 144
+    commit: 1268
   last360d:
-    since: 2025-12-06
+    since: 2025-12-07
     release: 0
     mergedPR: 1237
-    openPR: 352
+    openPR: 351
     closedIssue: 203
     openIssue: 272
-    commit: 2836
+    commit: 2842
   last720d:
-    since: 2024-12-11
+    since: 2024-12-12
     release: 0
-    mergedPR: 2889
-    openPR: 450
+    mergedPR: 2893
+    openPR: 449
     closedIssue: 530
     openIssue: 585
-    commit: 6128
+    commit: 6131
 total:
   release: 0
-  mergedPR: 7091
-  openPR: 619
+  mergedPR: 7095
+  openPR: 618
   closedIssue: 4944
   openIssue: 2458
-  commit: 25073
+  commit: 25079
 ---
 path: /home/runner/.x-repo/github.com/NixOS/nix
-collectedAt: 2026-12-01T18:59:41Z
+collectedAt: 2026-12-02T23:43:56Z
 loc:
   Cpp:
-    code: 105882
-    comments: 10836
-    blanks: 19442
+    code: 105884
+    comments: 10838
+    blanks: 19443
     files: 520
   CppHeader:
-    code: 24615
-    comments: 14322
-    blanks: 7682
-    files: 358
+    code: 24644
+    comments: 14337
+    blanks: 7688
+    files: 359
   Nix:
-    code: 17884
-    comments: 2051
-    blanks: 2543
+    code: 17895
+    comments: 2055
+    blanks: 2545
     files: 757
   Sh:
-    code: 13478
-    comments: 3136
-    blanks: 4003
+    code: 13487
+    comments: 3138
+    blanks: 4004
     files: 300
   Json:
     code: 4866
@@ -238,10 +238,10 @@ loc:
     blanks: 0
     files: 27
 total:
-  code: 178953
-  comments: 52259
-  blanks: 43250
-  files: 2759
+  code: 179004
+  comments: 52282
+  blanks: 43260
+  files: 2760
 ---
 date: "2026-11-30"
 repo:
