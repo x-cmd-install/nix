@@ -14,13 +14,13 @@ x install nix
 
 ## Code insight
 
-Total: **177,867** lines of code across **2135** files in the top 5 languages.
+Total: **177,681** lines of code across **2134** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Cpp | 106,026 | 10,868 | 19,461 | 521 |
-| CppHeader | 24,688 | 14,348 | 7,701 | 360 |
-| Nix | 17,894 | 2,055 | 2,546 | 757 |
+| Cpp | 106,036 | 10,844 | 19,470 | 522 |
+| CppHeader | 24,626 | 14,308 | 7,681 | 359 |
+| Nix | 17,761 | 2,048 | 2,514 | 756 |
 | Sh | 13,516 | 3,139 | 4,014 | 301 |
 | Json | 4,866 | 0 | 0 | 196 |
 
@@ -42,22 +42,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 18,125 · **Forks**: 2,097 · **Open issues**: 7,405 · **Contributors**: 918
+- **Stars**: 18,131 · **Forks**: 2,098 · **Open issues**: 7,406 · **Contributors**: 918
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 7103 · **Open PRs**: 620 · **Closed issues**: 4946 · **Open issues**: 2459 · **Commits**: 25106
+- **Releases**: 0 · **Merged PRs**: 7105 · **Open PRs**: 621 · **Closed issues**: 4946 · **Open issues**: 2460 · **Commits**: 25124
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 0 | 87 | 48 | 8 | 32 | 278 |
-| last60d | 2026-10-06 | 0 | 186 | 106 | 23 | 57 | 549 |
-| 90d | 2026-09-06 | 0 | 250 | 137 | 35 | 79 | 725 |
-| last180d | 2026-06-08 | 0 | 497 | 186 | 83 | 146 | 1295 |
-| 360d | 2025-12-10 | 0 | 1222 | 352 | 202 | 268 | 2869 |
-| last720d | 2024-12-15 | 0 | 2889 | 451 | 529 | 584 | 6142 |
+| 30d | 2026-11-06 | 0 | 86 | 48 | 8 | 32 | 210 |
+| last60d | 2026-10-07 | 0 | 185 | 105 | 23 | 57 | 501 |
+| 90d | 2026-09-07 | 0 | 250 | 137 | 35 | 78 | 663 |
+| last180d | 2026-06-09 | 0 | 499 | 187 | 83 | 147 | 1268 |
+| 360d | 2025-12-11 | 0 | 1223 | 353 | 202 | 269 | 2783 |
+| last720d | 2024-12-16 | 0 | 2884 | 452 | 528 | 584 | 6155 |
 
 ## Improve this data
 
@@ -68,4 +68,4 @@ Install metadata for nix lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T09:07:15Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T08:52:41Z._
