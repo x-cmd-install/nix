@@ -42,22 +42,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 18,185 · **Forks**: 2,106 · **Open issues**: 7,416 · **Contributors**: 920
+- **Stars**: 18,190 · **Forks**: 2,107 · **Open issues**: 7,419 · **Contributors**: 920
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 7158 · **Open PRs**: 614 · **Closed issues**: 4951 · **Open issues**: 2465 · **Commits**: 25241
+- **Releases**: 0 · **Merged PRs**: 7160 · **Open PRs**: 616 · **Closed issues**: 4951 · **Open issues**: 2468 · **Commits**: 25245
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 0 | 102 | 38 | 6 | 26 | 236 |
-| last60d | 2026-10-17 | 0 | 205 | 92 | 23 | 56 | 571 |
-| 90d | 2026-09-17 | 0 | 278 | 119 | 36 | 80 | 756 |
-| last180d | 2026-06-19 | 0 | 527 | 178 | 82 | 145 | 1349 |
-| 360d | 2025-12-21 | 0 | 1221 | 339 | 199 | 270 | 2847 |
-| last720d | 2024-12-26 | 0 | 2930 | 442 | 522 | 584 | 6221 |
+| 30d | 2026-11-17 | 0 | 102 | 41 | 6 | 27 | 239 |
+| last60d | 2026-10-18 | 0 | 203 | 88 | 20 | 58 | 575 |
+| 90d | 2026-09-18 | 0 | 277 | 120 | 36 | 81 | 760 |
+| last180d | 2026-06-20 | 0 | 529 | 180 | 82 | 147 | 1353 |
+| 360d | 2025-12-22 | 0 | 1222 | 339 | 197 | 272 | 2851 |
+| last720d | 2024-12-27 | 0 | 2930 | 444 | 521 | 587 | 6225 |
 
 ## Improve this data
 
@@ -68,4 +68,4 @@ Install metadata for nix lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T12:01:28Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T11:05:16Z._
