@@ -1,3 +1,39 @@
+- repo: raspbian_testing
+  subrepo: main
+  srcname: nix
+  binnames:
+    - nix-bin
+    - nix-setup-systemd
+  visiblename: nix
+  version: 2.35.4
+  origversion: 2.35.4+dfsg-1
+  status: outdated
+  maintainers:
+    - jljusten@debian.org
+  categories:
+    - misc
+- repo: stalix
+  srcname: bin/nix/unwrap
+  binname: bin/nix
+  visiblename: bin/nix
+  version: 2.36.1
+  origversion: null
+  status: newest
+  maintainers:
+    - anton@samokhvalov.xyz
+  categories:
+    - bin
+- repo: stalix_dev
+  srcname: bin/nix/unwrap
+  binname: bin/nix
+  visiblename: bin/nix
+  version: 2.36.1
+  origversion: null
+  status: newest
+  maintainers:
+    - anton@samokhvalov.xyz
+  categories:
+    - bin
 - repo: debian_14
   subrepo: forky/main
   srcname: nix
@@ -12,538 +48,13 @@
     - jljusten@debian.org
   categories:
     - misc
-- repo: debian_unstable
-  subrepo: sid/main
-  srcname: nix
-  binnames:
-    - nix-bin
-    - nix-setup-systemd
-  visiblename: nix
-  version: 2.35.4
-  origversion: 2.35.4+dfsg-1
-  status: outdated
-  maintainers:
-    - jljusten@debian.org
-  categories:
-    - misc
-- repo: devuan_unstable
-  subrepo: unstable/main
-  srcname: nix
-  binnames:
-    - nix-bin
-    - nix-setup-systemd
-  visiblename: nix
-  version: 2.35.4
-  origversion: 2.35.4+dfsg-1
-  status: outdated
-  maintainers:
-    - jljusten@debian.org
-  categories:
-    - misc
-- repo: alpine_3_23
-  subrepo: community
-  srcname: nix
-  binname: nix
-  visiblename: nix
-  version: 2.31.5
-  origversion: 2.31.5-r0
-  status: outdated
-  summary: The purely functional package manager
-  maintainers:
-    - folliekazetani@protonmail.com
-  licenses:
-    - LGPL-2.1-or-later
-- repo: alpine_3_23
-  subrepo: community
-  srcname: nix
-  binname: nix-bash-completion
-  visiblename: nix-bash-completion
-  version: 2.31.5
-  origversion: 2.31.5-r0
-  status: outdated
-  summary: Bash completions for nix
-  maintainers:
-    - folliekazetani@protonmail.com
-  licenses:
-    - LGPL-2.1-or-later
-- repo: alpine_3_23
-  subrepo: community
-  srcname: nix
-  binname: nix-dev
-  visiblename: nix-dev
-  version: 2.31.5
-  origversion: 2.31.5-r0
-  status: outdated
-  summary: The purely functional package manager (development files)
-  maintainers:
-    - folliekazetani@protonmail.com
-  licenses:
-    - LGPL-2.1-or-later
-- repo: alpine_3_23
-  subrepo: community
-  srcname: nix
-  binname: nix-doc
-  visiblename: nix-doc
-  version: 2.31.5
-  origversion: 2.31.5-r0
-  status: outdated
-  summary: The purely functional package manager (documentation)
-  maintainers:
-    - folliekazetani@protonmail.com
-  licenses:
-    - LGPL-2.1-or-later
-- repo: alpine_3_23
-  subrepo: community
-  srcname: nix
-  binname: nix-fish-completion
-  visiblename: nix-fish-completion
-  version: 2.31.5
-  origversion: 2.31.5-r0
-  status: outdated
-  summary: Fish completions for nix
-  maintainers:
-    - folliekazetani@protonmail.com
-  licenses:
-    - LGPL-2.1-or-later
-- repo: alpine_3_23
-  subrepo: community
-  srcname: nix
-  binname: nix-manual
-  visiblename: nix-manual
-  version: 2.31.5
-  origversion: 2.31.5-r0
-  status: outdated
-  summary: The purely functional package manager (HTML manual)
-  maintainers:
-    - folliekazetani@protonmail.com
-  licenses:
-    - LGPL-2.1-or-later
-- repo: alpine_3_23
-  subrepo: community
-  srcname: nix
-  binname: nix-openrc
-  visiblename: nix-openrc
-  version: 2.31.5
-  origversion: 2.31.5-r0
-  status: outdated
-  summary: The purely functional package manager (OpenRC init scripts)
-  maintainers:
-    - folliekazetani@protonmail.com
-  licenses:
-    - LGPL-2.1-or-later
-- repo: alpine_3_23
-  subrepo: community
-  srcname: nix
-  binname: nix-zsh-completion
-  visiblename: nix-zsh-completion
-  version: 2.31.5
-  origversion: 2.31.5-r0
-  status: outdated
-  summary: Zsh completions for nix
-  maintainers:
-    - folliekazetani@protonmail.com
-  licenses:
-    - LGPL-2.1-or-later
-- repo: gnuguix
-  srcname: nix
-  binname: nix
-  visiblename: nix
-  version: 2.32.8
-  origversion: null
-  status: outdated
-  summary: The Nix package manager
-- repo: alpine_3_23
-  subrepo: community
-  srcname: nix
-  binname: perl-nix
-  visiblename: perl-nix
-  version: 2.31.5
-  origversion: 2.31.5-r0
-  status: outdated
-  summary: The purely functional package manager (Perl bindings)
-  maintainers:
-    - folliekazetani@protonmail.com
-  licenses:
-    - LGPL-2.1-or-later
-- repo: alpine_3_24
-  subrepo: community
-  srcname: nix
-  binname: nix
-  visiblename: nix
-  version: 2.31.5
-  origversion: 2.31.5-r0
-  status: outdated
-  summary: The purely functional package manager
-  maintainers:
-    - folliekazetani@protonmail.com
-  licenses:
-    - LGPL-2.1-or-later
-- repo: alpine_3_24
-  subrepo: community
-  srcname: nix
-  binname: nix-bash-completion
-  visiblename: nix-bash-completion
-  version: 2.31.5
-  origversion: 2.31.5-r0
-  status: outdated
-  summary: Bash completions for nix
-  maintainers:
-    - folliekazetani@protonmail.com
-  licenses:
-    - LGPL-2.1-or-later
-- repo: alpine_3_24
-  subrepo: community
-  srcname: nix
-  binname: nix-dev
-  visiblename: nix-dev
-  version: 2.31.5
-  origversion: 2.31.5-r0
-  status: outdated
-  summary: The purely functional package manager (development files)
-  maintainers:
-    - folliekazetani@protonmail.com
-  licenses:
-    - LGPL-2.1-or-later
-- repo: alpine_3_24
-  subrepo: community
-  srcname: nix
-  binname: nix-doc
-  visiblename: nix-doc
-  version: 2.31.5
-  origversion: 2.31.5-r0
-  status: outdated
-  summary: The purely functional package manager (documentation)
-  maintainers:
-    - folliekazetani@protonmail.com
-  licenses:
-    - LGPL-2.1-or-later
-- repo: alpine_3_24
-  subrepo: community
-  srcname: nix
-  binname: nix-fish-completion
-  visiblename: nix-fish-completion
-  version: 2.31.5
-  origversion: 2.31.5-r0
-  status: outdated
-  summary: Fish completions for nix
-  maintainers:
-    - folliekazetani@protonmail.com
-  licenses:
-    - LGPL-2.1-or-later
-- repo: alpine_3_24
-  subrepo: community
-  srcname: nix
-  binname: nix-manual
-  visiblename: nix-manual
-  version: 2.31.5
-  origversion: 2.31.5-r0
-  status: outdated
-  summary: The purely functional package manager (HTML manual)
-  maintainers:
-    - folliekazetani@protonmail.com
-  licenses:
-    - LGPL-2.1-or-later
-- repo: alpine_3_24
-  subrepo: community
-  srcname: nix
-  binname: nix-openrc
-  visiblename: nix-openrc
-  version: 2.31.5
-  origversion: 2.31.5-r0
-  status: outdated
-  summary: The purely functional package manager (OpenRC init scripts)
-  maintainers:
-    - folliekazetani@protonmail.com
-  licenses:
-    - LGPL-2.1-or-later
-- repo: alpine_3_24
-  subrepo: community
-  srcname: nix
-  binname: nix-zsh-completion
-  visiblename: nix-zsh-completion
-  version: 2.31.5
-  origversion: 2.31.5-r0
-  status: outdated
-  summary: Zsh completions for nix
-  maintainers:
-    - folliekazetani@protonmail.com
-  licenses:
-    - LGPL-2.1-or-later
-- repo: alpine_3_24
-  subrepo: community
-  srcname: nix
-  binname: perl-nix
-  visiblename: perl-nix
-  version: 2.31.5
-  origversion: 2.31.5-r0
-  status: outdated
-  summary: The purely functional package manager (Perl bindings)
-  maintainers:
-    - folliekazetani@protonmail.com
-  licenses:
-    - LGPL-2.1-or-later
-- repo: kali_rolling
-  subrepo: main
-  srcname: nix
-  binnames:
-    - nix-bin
-    - nix-setup-systemd
-  visiblename: nix
-  version: 2.35.4
-  origversion: 2.35.4+dfsg-1
-  status: outdated
-  maintainers:
-    - jljusten@debian.org
-  categories:
-    - misc
-- repo: alpine_3_25
-  subrepo: community
-  srcname: nix
-  binname: nix
-  visiblename: nix
-  version: 2.31.5
-  origversion: 2.31.5-r3
-  status: outdated
-  summary: The purely functional package manager
-  maintainers:
-    - folliekazetani@protonmail.com
-  licenses:
-    - LGPL-2.1-or-later
-- repo: alpine_3_25
-  subrepo: community
-  srcname: nix
-  binname: nix-bash-completion
-  visiblename: nix-bash-completion
-  version: 2.31.5
-  origversion: 2.31.5-r3
-  status: outdated
-  summary: Bash completions for nix
-  maintainers:
-    - folliekazetani@protonmail.com
-  licenses:
-    - LGPL-2.1-or-later
-- repo: alpine_3_25
-  subrepo: community
-  srcname: nix
-  binname: nix-dev
-  visiblename: nix-dev
-  version: 2.31.5
-  origversion: 2.31.5-r3
-  status: outdated
-  summary: The purely functional package manager (development files)
-  maintainers:
-    - folliekazetani@protonmail.com
-  licenses:
-    - LGPL-2.1-or-later
-- repo: alpine_3_25
-  subrepo: community
-  srcname: nix
-  binname: nix-doc
-  visiblename: nix-doc
-  version: 2.31.5
-  origversion: 2.31.5-r3
-  status: outdated
-  summary: The purely functional package manager (documentation)
-  maintainers:
-    - folliekazetani@protonmail.com
-  licenses:
-    - LGPL-2.1-or-later
-- repo: alpine_3_25
-  subrepo: community
-  srcname: nix
-  binname: nix-fish-completion
-  visiblename: nix-fish-completion
-  version: 2.31.5
-  origversion: 2.31.5-r3
-  status: outdated
-  summary: Fish completions for nix
-  maintainers:
-    - folliekazetani@protonmail.com
-  licenses:
-    - LGPL-2.1-or-later
-- repo: alpine_3_25
-  subrepo: community
-  srcname: nix
-  binname: nix-manual
-  visiblename: nix-manual
-  version: 2.31.5
-  origversion: 2.31.5-r3
-  status: outdated
-  summary: The purely functional package manager (HTML manual)
-  maintainers:
-    - folliekazetani@protonmail.com
-  licenses:
-    - LGPL-2.1-or-later
-- repo: alpine_3_25
-  subrepo: community
-  srcname: nix
-  binname: nix-openrc
-  visiblename: nix-openrc
-  version: 2.31.5
-  origversion: 2.31.5-r3
-  status: outdated
-  summary: The purely functional package manager (OpenRC init scripts)
-  maintainers:
-    - folliekazetani@protonmail.com
-  licenses:
-    - LGPL-2.1-or-later
-- repo: alpine_3_25
-  subrepo: community
-  srcname: nix
-  binname: nix-zsh-completion
-  visiblename: nix-zsh-completion
-  version: 2.31.5
-  origversion: 2.31.5-r3
-  status: outdated
-  summary: Zsh completions for nix
-  maintainers:
-    - folliekazetani@protonmail.com
-  licenses:
-    - LGPL-2.1-or-later
-- repo: alpine_3_25
-  subrepo: community
-  srcname: nix
-  binname: perl-nix
-  visiblename: perl-nix
-  version: 2.31.5
-  origversion: 2.31.5-r3
-  status: outdated
-  summary: The purely functional package manager (Perl bindings)
-  maintainers:
-    - folliekazetani@protonmail.com
-  licenses:
-    - LGPL-2.1-or-later
-- repo: alpine_edge
-  subrepo: community
-  srcname: nix
-  binname: nix
-  visiblename: nix
-  version: 2.36.0
-  origversion: 2.36.0-r0
-  status: newest
-  summary: The purely functional package manager
-  maintainers:
-    - folliekazetani@protonmail.com
-  licenses:
-    - LGPL-2.1-or-later
-- repo: alpine_edge
-  subrepo: community
-  srcname: nix
-  binname: nix-bash-completion
-  visiblename: nix-bash-completion
-  version: 2.36.0
-  origversion: 2.36.0-r0
-  status: newest
-  summary: Bash completions for nix
-  maintainers:
-    - folliekazetani@protonmail.com
-  licenses:
-    - LGPL-2.1-or-later
-- repo: alpine_edge
-  subrepo: community
-  srcname: nix
-  binname: nix-dev
-  visiblename: nix-dev
-  version: 2.36.0
-  origversion: 2.36.0-r0
-  status: newest
-  summary: The purely functional package manager (development files)
-  maintainers:
-    - folliekazetani@protonmail.com
-  licenses:
-    - LGPL-2.1-or-later
-- repo: alpine_edge
-  subrepo: community
-  srcname: nix
-  binname: nix-doc
-  visiblename: nix-doc
-  version: 2.36.0
-  origversion: 2.36.0-r0
-  status: newest
-  summary: The purely functional package manager (documentation)
-  maintainers:
-    - folliekazetani@protonmail.com
-  licenses:
-    - LGPL-2.1-or-later
-- repo: alpine_edge
-  subrepo: community
-  srcname: nix
-  binname: nix-fish-completion
-  visiblename: nix-fish-completion
-  version: 2.36.0
-  origversion: 2.36.0-r0
-  status: newest
-  summary: Fish completions for nix
-  maintainers:
-    - folliekazetani@protonmail.com
-  licenses:
-    - LGPL-2.1-or-later
-- repo: alpine_edge
-  subrepo: community
-  srcname: nix
-  binname: nix-manual
-  visiblename: nix-manual
-  version: 2.36.0
-  origversion: 2.36.0-r0
-  status: newest
-  summary: The purely functional package manager (C API manual)
-  maintainers:
-    - folliekazetani@protonmail.com
-  licenses:
-    - LGPL-2.1-or-later
-- repo: alpine_edge
-  subrepo: community
-  srcname: nix
-  binname: nix-openrc
-  visiblename: nix-openrc
-  version: 2.36.0
-  origversion: 2.36.0-r0
-  status: newest
-  summary: The purely functional package manager (OpenRC init scripts)
-  maintainers:
-    - folliekazetani@protonmail.com
-  licenses:
-    - LGPL-2.1-or-later
-- repo: alpine_edge
-  subrepo: community
-  srcname: nix
-  binname: nix-zsh-completion
-  visiblename: nix-zsh-completion
-  version: 2.36.0
-  origversion: 2.36.0-r0
-  status: newest
-  summary: Zsh completions for nix
-  maintainers:
-    - folliekazetani@protonmail.com
-  licenses:
-    - LGPL-2.1-or-later
-- repo: altsisyphus
-  srcname: nix
-  binnames:
-    - libnix
-    - libnix-debuginfo
-    - nix
-    - nix-debuginfo
-    - nix-devel
-    - nix-doc
-  visiblename: nix
-  version: 2.35.1
-  origversion: 2.35.1-alt1
-  status: outdated
-  summary: Nix software deployment system
-  maintainers:
-    - boria138@altlinux.org
-  licenses:
-    - LGPLv2+
-  categories:
-    - System/Configuration/Packaging
 - repo: arch
   subrepo: extra
   srcname: nix
   binname: nix
   visiblename: nix
-  version: 2.36.0
-  origversion: 2.36.0-1
+  version: 2.36.1
+  origversion: 2.36.1-1
   status: newest
   summary: A purely functional package manager
   licenses:
@@ -572,6 +83,509 @@
     - alerque@aur
   licenses:
     - LGPL-2.1-only
+- repo: alpine_3_23
+  subrepo: community
+  srcname: nix
+  binname: nix
+  visiblename: nix
+  version: 2.31.5
+  origversion: 2.31.5-r0
+  status: outdated
+  summary: The purely functional package manager
+  maintainers:
+    - folliekazetani@protonmail.com
+  licenses:
+    - LGPL-2.1-or-later
+- repo: alpine_3_23
+  subrepo: community
+  srcname: nix
+  binname: nix-bash-completion
+  visiblename: nix-bash-completion
+  version: 2.31.5
+  origversion: 2.31.5-r0
+  status: outdated
+  summary: Bash completions for nix
+  maintainers:
+    - folliekazetani@protonmail.com
+  licenses:
+    - LGPL-2.1-or-later
+- repo: alpine_3_23
+  subrepo: community
+  srcname: nix
+  binname: nix-dev
+  visiblename: nix-dev
+  version: 2.31.5
+  origversion: 2.31.5-r0
+  status: outdated
+  summary: The purely functional package manager (development files)
+  maintainers:
+    - folliekazetani@protonmail.com
+  licenses:
+    - LGPL-2.1-or-later
+- repo: alpine_3_23
+  subrepo: community
+  srcname: nix
+  binname: nix-doc
+  visiblename: nix-doc
+  version: 2.31.5
+  origversion: 2.31.5-r0
+  status: outdated
+  summary: The purely functional package manager (documentation)
+  maintainers:
+    - folliekazetani@protonmail.com
+  licenses:
+    - LGPL-2.1-or-later
+- repo: alpine_3_23
+  subrepo: community
+  srcname: nix
+  binname: nix-fish-completion
+  visiblename: nix-fish-completion
+  version: 2.31.5
+  origversion: 2.31.5-r0
+  status: outdated
+  summary: Fish completions for nix
+  maintainers:
+    - folliekazetani@protonmail.com
+  licenses:
+    - LGPL-2.1-or-later
+- repo: alpine_3_23
+  subrepo: community
+  srcname: nix
+  binname: nix-manual
+  visiblename: nix-manual
+  version: 2.31.5
+  origversion: 2.31.5-r0
+  status: outdated
+  summary: The purely functional package manager (HTML manual)
+  maintainers:
+    - folliekazetani@protonmail.com
+  licenses:
+    - LGPL-2.1-or-later
+- repo: alpine_3_23
+  subrepo: community
+  srcname: nix
+  binname: nix-openrc
+  visiblename: nix-openrc
+  version: 2.31.5
+  origversion: 2.31.5-r0
+  status: outdated
+  summary: The purely functional package manager (OpenRC init scripts)
+  maintainers:
+    - folliekazetani@protonmail.com
+  licenses:
+    - LGPL-2.1-or-later
+- repo: alpine_3_23
+  subrepo: community
+  srcname: nix
+  binname: nix-zsh-completion
+  visiblename: nix-zsh-completion
+  version: 2.31.5
+  origversion: 2.31.5-r0
+  status: outdated
+  summary: Zsh completions for nix
+  maintainers:
+    - folliekazetani@protonmail.com
+  licenses:
+    - LGPL-2.1-or-later
+- repo: alpine_3_23
+  subrepo: community
+  srcname: nix
+  binname: perl-nix
+  visiblename: perl-nix
+  version: 2.31.5
+  origversion: 2.31.5-r0
+  status: outdated
+  summary: The purely functional package manager (Perl bindings)
+  maintainers:
+    - folliekazetani@protonmail.com
+  licenses:
+    - LGPL-2.1-or-later
+- repo: alpine_3_24
+  subrepo: community
+  srcname: nix
+  binname: nix
+  visiblename: nix
+  version: 2.31.5
+  origversion: 2.31.5-r0
+  status: outdated
+  summary: The purely functional package manager
+  maintainers:
+    - folliekazetani@protonmail.com
+  licenses:
+    - LGPL-2.1-or-later
+- repo: alpine_3_24
+  subrepo: community
+  srcname: nix
+  binname: nix-bash-completion
+  visiblename: nix-bash-completion
+  version: 2.31.5
+  origversion: 2.31.5-r0
+  status: outdated
+  summary: Bash completions for nix
+  maintainers:
+    - folliekazetani@protonmail.com
+  licenses:
+    - LGPL-2.1-or-later
+- repo: alpine_3_24
+  subrepo: community
+  srcname: nix
+  binname: nix-dev
+  visiblename: nix-dev
+  version: 2.31.5
+  origversion: 2.31.5-r0
+  status: outdated
+  summary: The purely functional package manager (development files)
+  maintainers:
+    - folliekazetani@protonmail.com
+  licenses:
+    - LGPL-2.1-or-later
+- repo: alpine_3_24
+  subrepo: community
+  srcname: nix
+  binname: nix-doc
+  visiblename: nix-doc
+  version: 2.31.5
+  origversion: 2.31.5-r0
+  status: outdated
+  summary: The purely functional package manager (documentation)
+  maintainers:
+    - folliekazetani@protonmail.com
+  licenses:
+    - LGPL-2.1-or-later
+- repo: alpine_3_24
+  subrepo: community
+  srcname: nix
+  binname: nix-fish-completion
+  visiblename: nix-fish-completion
+  version: 2.31.5
+  origversion: 2.31.5-r0
+  status: outdated
+  summary: Fish completions for nix
+  maintainers:
+    - folliekazetani@protonmail.com
+  licenses:
+    - LGPL-2.1-or-later
+- repo: alpine_3_24
+  subrepo: community
+  srcname: nix
+  binname: nix-manual
+  visiblename: nix-manual
+  version: 2.31.5
+  origversion: 2.31.5-r0
+  status: outdated
+  summary: The purely functional package manager (HTML manual)
+  maintainers:
+    - folliekazetani@protonmail.com
+  licenses:
+    - LGPL-2.1-or-later
+- repo: alpine_3_24
+  subrepo: community
+  srcname: nix
+  binname: nix-openrc
+  visiblename: nix-openrc
+  version: 2.31.5
+  origversion: 2.31.5-r0
+  status: outdated
+  summary: The purely functional package manager (OpenRC init scripts)
+  maintainers:
+    - folliekazetani@protonmail.com
+  licenses:
+    - LGPL-2.1-or-later
+- repo: alpine_3_24
+  subrepo: community
+  srcname: nix
+  binname: nix-zsh-completion
+  visiblename: nix-zsh-completion
+  version: 2.31.5
+  origversion: 2.31.5-r0
+  status: outdated
+  summary: Zsh completions for nix
+  maintainers:
+    - folliekazetani@protonmail.com
+  licenses:
+    - LGPL-2.1-or-later
+- repo: alpine_3_24
+  subrepo: community
+  srcname: nix
+  binname: perl-nix
+  visiblename: perl-nix
+  version: 2.31.5
+  origversion: 2.31.5-r0
+  status: outdated
+  summary: The purely functional package manager (Perl bindings)
+  maintainers:
+    - folliekazetani@protonmail.com
+  licenses:
+    - LGPL-2.1-or-later
+- repo: alpine_3_25
+  subrepo: community
+  srcname: nix
+  binname: nix
+  visiblename: nix
+  version: 2.31.5
+  origversion: 2.31.5-r3
+  status: outdated
+  summary: The purely functional package manager
+  maintainers:
+    - folliekazetani@protonmail.com
+  licenses:
+    - LGPL-2.1-or-later
+- repo: alpine_3_25
+  subrepo: community
+  srcname: nix
+  binname: nix-bash-completion
+  visiblename: nix-bash-completion
+  version: 2.31.5
+  origversion: 2.31.5-r3
+  status: outdated
+  summary: Bash completions for nix
+  maintainers:
+    - folliekazetani@protonmail.com
+  licenses:
+    - LGPL-2.1-or-later
+- repo: alpine_3_25
+  subrepo: community
+  srcname: nix
+  binname: nix-dev
+  visiblename: nix-dev
+  version: 2.31.5
+  origversion: 2.31.5-r3
+  status: outdated
+  summary: The purely functional package manager (development files)
+  maintainers:
+    - folliekazetani@protonmail.com
+  licenses:
+    - LGPL-2.1-or-later
+- repo: alpine_3_25
+  subrepo: community
+  srcname: nix
+  binname: nix-doc
+  visiblename: nix-doc
+  version: 2.31.5
+  origversion: 2.31.5-r3
+  status: outdated
+  summary: The purely functional package manager (documentation)
+  maintainers:
+    - folliekazetani@protonmail.com
+  licenses:
+    - LGPL-2.1-or-later
+- repo: alpine_3_25
+  subrepo: community
+  srcname: nix
+  binname: nix-fish-completion
+  visiblename: nix-fish-completion
+  version: 2.31.5
+  origversion: 2.31.5-r3
+  status: outdated
+  summary: Fish completions for nix
+  maintainers:
+    - folliekazetani@protonmail.com
+  licenses:
+    - LGPL-2.1-or-later
+- repo: alpine_3_25
+  subrepo: community
+  srcname: nix
+  binname: nix-manual
+  visiblename: nix-manual
+  version: 2.31.5
+  origversion: 2.31.5-r3
+  status: outdated
+  summary: The purely functional package manager (HTML manual)
+  maintainers:
+    - folliekazetani@protonmail.com
+  licenses:
+    - LGPL-2.1-or-later
+- repo: alpine_3_25
+  subrepo: community
+  srcname: nix
+  binname: nix-openrc
+  visiblename: nix-openrc
+  version: 2.31.5
+  origversion: 2.31.5-r3
+  status: outdated
+  summary: The purely functional package manager (OpenRC init scripts)
+  maintainers:
+    - folliekazetani@protonmail.com
+  licenses:
+    - LGPL-2.1-or-later
+- repo: alpine_3_25
+  subrepo: community
+  srcname: nix
+  binname: nix-zsh-completion
+  visiblename: nix-zsh-completion
+  version: 2.31.5
+  origversion: 2.31.5-r3
+  status: outdated
+  summary: Zsh completions for nix
+  maintainers:
+    - folliekazetani@protonmail.com
+  licenses:
+    - LGPL-2.1-or-later
+- repo: alpine_3_25
+  subrepo: community
+  srcname: nix
+  binname: perl-nix
+  visiblename: perl-nix
+  version: 2.31.5
+  origversion: 2.31.5-r3
+  status: outdated
+  summary: The purely functional package manager (Perl bindings)
+  maintainers:
+    - folliekazetani@protonmail.com
+  licenses:
+    - LGPL-2.1-or-later
+- repo: alpine_edge
+  subrepo: community
+  srcname: nix
+  binname: nix
+  visiblename: nix
+  version: 2.36.0
+  origversion: 2.36.0-r0
+  status: outdated
+  summary: The purely functional package manager
+  maintainers:
+    - folliekazetani@protonmail.com
+  licenses:
+    - LGPL-2.1-or-later
+- repo: alpine_edge
+  subrepo: community
+  srcname: nix
+  binname: nix-bash-completion
+  visiblename: nix-bash-completion
+  version: 2.36.0
+  origversion: 2.36.0-r0
+  status: outdated
+  summary: Bash completions for nix
+  maintainers:
+    - folliekazetani@protonmail.com
+  licenses:
+    - LGPL-2.1-or-later
+- repo: alpine_edge
+  subrepo: community
+  srcname: nix
+  binname: nix-dev
+  visiblename: nix-dev
+  version: 2.36.0
+  origversion: 2.36.0-r0
+  status: outdated
+  summary: The purely functional package manager (development files)
+  maintainers:
+    - folliekazetani@protonmail.com
+  licenses:
+    - LGPL-2.1-or-later
+- repo: alpine_edge
+  subrepo: community
+  srcname: nix
+  binname: nix-doc
+  visiblename: nix-doc
+  version: 2.36.0
+  origversion: 2.36.0-r0
+  status: outdated
+  summary: The purely functional package manager (documentation)
+  maintainers:
+    - folliekazetani@protonmail.com
+  licenses:
+    - LGPL-2.1-or-later
+- repo: alpine_edge
+  subrepo: community
+  srcname: nix
+  binname: nix-fish-completion
+  visiblename: nix-fish-completion
+  version: 2.36.0
+  origversion: 2.36.0-r0
+  status: outdated
+  summary: Fish completions for nix
+  maintainers:
+    - folliekazetani@protonmail.com
+  licenses:
+    - LGPL-2.1-or-later
+- repo: alpine_edge
+  subrepo: community
+  srcname: nix
+  binname: nix-manual
+  visiblename: nix-manual
+  version: 2.36.0
+  origversion: 2.36.0-r0
+  status: outdated
+  summary: The purely functional package manager (C API manual)
+  maintainers:
+    - folliekazetani@protonmail.com
+  licenses:
+    - LGPL-2.1-or-later
+- repo: alpine_edge
+  subrepo: community
+  srcname: nix
+  binname: nix-openrc
+  visiblename: nix-openrc
+  version: 2.36.0
+  origversion: 2.36.0-r0
+  status: outdated
+  summary: The purely functional package manager (OpenRC init scripts)
+  maintainers:
+    - folliekazetani@protonmail.com
+  licenses:
+    - LGPL-2.1-or-later
+- repo: alpine_edge
+  subrepo: community
+  srcname: nix
+  binname: nix-zsh-completion
+  visiblename: nix-zsh-completion
+  version: 2.36.0
+  origversion: 2.36.0-r0
+  status: outdated
+  summary: Zsh completions for nix
+  maintainers:
+    - folliekazetani@protonmail.com
+  licenses:
+    - LGPL-2.1-or-later
+- repo: altsisyphus
+  srcname: nix
+  binnames:
+    - libnix
+    - libnix-debuginfo
+    - nix
+    - nix-debuginfo
+    - nix-devel
+    - nix-doc
+  visiblename: nix
+  version: 2.35.1
+  origversion: 2.35.1-alt1
+  status: outdated
+  summary: Nix software deployment system
+  maintainers:
+    - boria138@altlinux.org
+  licenses:
+    - LGPLv2+
+  categories:
+    - System/Configuration/Packaging
+- repo: debian_unstable
+  subrepo: sid/main
+  srcname: nix
+  binnames:
+    - nix-bin
+    - nix-setup-systemd
+  visiblename: nix
+  version: 2.35.4
+  origversion: 2.35.4+dfsg-1
+  status: outdated
+  maintainers:
+    - jljusten@debian.org
+  categories:
+    - misc
+- repo: devuan_unstable
+  subrepo: unstable/main
+  srcname: nix
+  binnames:
+    - nix-bin
+    - nix-setup-systemd
+  visiblename: nix
+  version: 2.35.4
+  origversion: 2.35.4+dfsg-1
+  status: outdated
+  maintainers:
+    - jljusten@debian.org
+  categories:
+    - misc
 - repo: epel_10
   srcname: nix
   binnames:
@@ -640,28 +654,6 @@
   categories:
     - Unspecified
 - repo: fedora_44
-  subrepo: release
-  srcname: nix
-  binnames:
-    - nix
-    - nix-core
-    - nix-daemon
-    - nix-devel
-    - nix-doc
-    - nix-filesystem
-    - nix-legacy
-    - nix-libs
-    - nix-system
-  visiblename: nix
-  version: 2.34.5
-  origversion: 2.34.5-1.fc44
-  status: legacy
-  summary: A purely functional package manager
-  licenses:
-    - LGPL-2.1-or-later
-  categories:
-    - Unspecified
-- repo: fedora_44
   subrepo: updates
   srcname: nix
   binnames:
@@ -678,6 +670,28 @@
   version: 2.35.6
   origversion: 2.35.6-1.fc44
   status: outdated
+  summary: A purely functional package manager
+  licenses:
+    - LGPL-2.1-or-later
+  categories:
+    - Unspecified
+- repo: fedora_44
+  subrepo: release
+  srcname: nix
+  binnames:
+    - nix
+    - nix-core
+    - nix-daemon
+    - nix-devel
+    - nix-doc
+    - nix-filesystem
+    - nix-legacy
+    - nix-libs
+    - nix-system
+  visiblename: nix
+  version: 2.34.5
+  origversion: 2.34.5-1.fc44
+  status: legacy
   summary: A purely functional package manager
   licenses:
     - LGPL-2.1-or-later
@@ -741,20 +755,42 @@
     - nix-libs
     - nix-system
   visiblename: nix
-  version: 2.36.0
-  origversion: 2.36.0-3.fc46
+  version: 2.36.1
+  origversion: 2.36.1-1.fc46
   status: newest
   summary: A purely functional package manager
   licenses:
     - LGPL-2.1-or-later
   categories:
     - Unspecified
+- repo: gnuguix
+  srcname: nix
+  binname: nix
+  visiblename: nix
+  version: 2.32.8
+  origversion: null
+  status: outdated
+  summary: The Nix package manager
+- repo: kali_rolling
+  subrepo: main
+  srcname: nix
+  binnames:
+    - nix-bin
+    - nix-setup-systemd
+  visiblename: nix
+  version: 2.35.4
+  origversion: 2.35.4+dfsg-1
+  status: outdated
+  maintainers:
+    - jljusten@debian.org
+  categories:
+    - misc
 - repo: liguros_develop
   srcname: sys-apps/nix
   visiblename: sys-apps/nix
-  version: 2.35.6
+  version: 2.36.1
   origversion: null
-  status: legacy
+  status: newest
   summary: A purely functional package manager
   maintainers:
     - dev@liguros.net
@@ -768,7 +804,7 @@
   visiblename: sys-apps/nix
   version: 2.36.0
   origversion: null
-  status: newest
+  status: legacy
   summary: A purely functional package manager
   maintainers:
     - dev@liguros.net
@@ -782,9 +818,9 @@
   srcname: nix
   binname: nix
   visiblename: nix
-  version: 2.35.6
-  origversion: 2.35.6-1
-  status: outdated
+  version: 2.36.1
+  origversion: 2.36.1-1
+  status: newest
   summary: A purely functional package manager
   licenses:
     - LGPL-2.1-only
@@ -793,8 +829,8 @@
   srcname: nix
   binname: nix
   visiblename: nix
-  version: 2.36.0
-  origversion: 2.36.0-1
+  version: 2.36.1
+  origversion: 2.36.1-1
   status: newest
   summary: A purely functional package manager
   licenses:
@@ -804,8 +840,8 @@
   srcname: nix
   binname: nix
   visiblename: nix
-  version: 2.36.0
-  origversion: 2.36.0-1
+  version: 2.36.1
+  origversion: 2.36.1-1
   status: newest
   summary: A purely functional package manager
   licenses:
@@ -1384,7 +1420,7 @@
   visiblename: nix
   version: 2.36.0
   origversion: null
-  status: newest
+  status: outdated
   summary: Nix package manager
   maintainers:
     - artturin@artturin.com
@@ -1407,7 +1443,7 @@
   visiblename: nix
   version: 2.36.0
   origversion: null
-  status: newest
+  status: outdated
   summary: Nix package manager
   maintainers:
     - artturin@artturin.com
@@ -1562,7 +1598,7 @@
 - repo: nix_unstable
   srcname: nixVersions.latest
   visiblename: nix
-  version: 2.36.0
+  version: 2.36.1
   origversion: null
   status: newest
   summary: Nix package manager
@@ -1585,7 +1621,7 @@
 - repo: nix_unstable
   srcname: nixVersions.nix_2_36
   visiblename: nix
-  version: 2.36.0
+  version: 2.36.1
   origversion: null
   status: newest
   summary: Nix package manager
@@ -1641,49 +1677,13 @@
     - nix-fish-completion
   visiblename: nix
   version: 2.35.6
-  origversion: 2.35.6-1.1
+  origversion: 2.35.6-1.2
   status: outdated
   summary: The purely functional package manager
   licenses:
     - LGPL-2.1-only
   categories:
     - Unspecified
-- repo: raspbian_testing
-  subrepo: main
-  srcname: nix
-  binnames:
-    - nix-bin
-    - nix-setup-systemd
-  visiblename: nix
-  version: 2.35.4
-  origversion: 2.35.4+dfsg-1
-  status: outdated
-  maintainers:
-    - jljusten@debian.org
-  categories:
-    - misc
-- repo: stalix
-  srcname: bin/nix/unwrap
-  binname: bin/nix
-  visiblename: bin/nix
-  version: 2.36.0
-  origversion: null
-  status: newest
-  maintainers:
-    - anton@samokhvalov.xyz
-  categories:
-    - bin
-- repo: stalix_dev
-  srcname: bin/nix/unwrap
-  binname: bin/nix
-  visiblename: bin/nix
-  version: 2.36.0
-  origversion: null
-  status: newest
-  maintainers:
-    - anton@samokhvalov.xyz
-  categories:
-    - bin
 - repo: ubuntu_26_10
   subrepo: stonking/universe
   srcname: nix
@@ -1730,22 +1730,123 @@
   visiblename: Nix
   version: 2.36.0
   origversion: null
-  status: newest
+  status: outdated
   summary: cross-platform package manager
   licenses:
     - GNU Lesser General Public License, version 2.1
-- repo: freebsd
-  srcname: sysutils/nix
-  binname: nix
-  visiblename: sysutils/nix
-  version: 2.32.4
-  origversion: 2.32.4_7
+- repo: pureos_byzantium
+  subrepo: byzantium/main
+  srcname: nix
+  binnames:
+    - nix-bin
+    - nix-setup-systemd
+  visiblename: nix
+  version: 2.3.7
+  origversion: 2.3.7+dfsg1-1
   status: outdated
-  summary: Purely functional package manager
   maintainers:
-    - ashish@freebsd.org
+    - thomas@koch.ro
   categories:
-    - sysutils
+    - devel
+  vulnerable: true
+- repo: pureos_landing
+  subrepo: landing/main
+  srcname: nix
+  binnames:
+    - nix-bin
+    - nix-setup-systemd
+  visiblename: nix
+  version: 2.26.3
+  origversion: 2.26.3+dfsg-1
+  status: outdated
+  maintainers:
+    - jljusten@debian.org
+  categories:
+    - devel
+  vulnerable: true
+- repo: raspbian_oldstable
+  subrepo: main
+  srcname: nix
+  binnames:
+    - nix-bin
+    - nix-setup-systemd
+  visiblename: nix
+  version: 2.8.0
+  origversion: 2.8.0-1.1
+  status: outdated
+  maintainers:
+    - thomas@koch.ro
+  categories:
+    - misc
+  vulnerable: true
+- repo: raspbian_stable
+  subrepo: main
+  srcname: nix
+  binnames:
+    - nix-bin
+    - nix-setup-systemd
+  visiblename: nix
+  version: 2.26.3
+  origversion: 2.26.3+dfsg-1
+  status: outdated
+  maintainers:
+    - jljusten@debian.org
+  categories:
+    - misc
+  vulnerable: true
+- repo: slackbuilds
+  srcname: system/nix
+  visiblename: system/nix
+  version: 2.17.2
+  origversion: null
+  status: outdated
+  maintainers:
+    - pouria.rz@outlook.com
+  categories:
+    - system
+  vulnerable: true
+- repo: alpine_3_20
+  subrepo: community
+  srcname: nix
+  binname: nix-manual
+  visiblename: nix-manual
+  version: 2.22.0
+  origversion: 2.22.0-r0
+  status: outdated
+  summary: The purely functional package manager (HTML manual)
+  maintainers:
+    - folliekazetani@protonmail.com
+  licenses:
+    - LGPL-2.1-or-later
+  vulnerable: true
+- repo: alpine_3_20
+  subrepo: community
+  srcname: nix
+  binname: nix-openrc
+  visiblename: nix-openrc
+  version: 2.22.0
+  origversion: 2.22.0-r0
+  status: outdated
+  summary: The purely functional package manager (OpenRC init scripts)
+  maintainers:
+    - folliekazetani@protonmail.com
+  licenses:
+    - LGPL-2.1-or-later
+  vulnerable: true
+- repo: ubuntu_22_04
+  subrepo: jammy/universe
+  srcname: nix
+  binnames:
+    - nix-bin
+    - nix-setup-systemd
+  visiblename: nix
+  version: 2.6.0
+  origversion: 2.6.0+dfsg-3
+  status: outdated
+  maintainers:
+    - thomas@koch.ro
+  categories:
+    - universe/misc
   vulnerable: true
 - repo: alpine_3_20
   subrepo: community
@@ -1774,6 +1875,21 @@
     - folliekazetani@protonmail.com
   licenses:
     - LGPL-2.1-or-later
+  vulnerable: true
+- repo: parrot
+  subrepo: parrot/main
+  srcname: nix
+  binnames:
+    - nix-bin
+    - nix-setup-systemd
+  visiblename: nix
+  version: 2.26.3
+  origversion: 2.26.3+dfsg-1
+  status: outdated
+  maintainers:
+    - jljusten@debian.org
+  categories:
+    - misc
   vulnerable: true
 - repo: alpine_3_20
   subrepo: community
@@ -1812,258 +1928,6 @@
   origversion: 2.22.0-r0
   status: outdated
   summary: Fish completions for nix
-  maintainers:
-    - folliekazetani@protonmail.com
-  licenses:
-    - LGPL-2.1-or-later
-  vulnerable: true
-- repo: alpine_3_20
-  subrepo: community
-  srcname: nix
-  binname: nix-manual
-  visiblename: nix-manual
-  version: 2.22.0
-  origversion: 2.22.0-r0
-  status: outdated
-  summary: The purely functional package manager (HTML manual)
-  maintainers:
-    - folliekazetani@protonmail.com
-  licenses:
-    - LGPL-2.1-or-later
-  vulnerable: true
-- repo: alpine_3_20
-  subrepo: community
-  srcname: nix
-  binname: nix-openrc
-  visiblename: nix-openrc
-  version: 2.22.0
-  origversion: 2.22.0-r0
-  status: outdated
-  summary: The purely functional package manager (OpenRC init scripts)
-  maintainers:
-    - folliekazetani@protonmail.com
-  licenses:
-    - LGPL-2.1-or-later
-  vulnerable: true
-- repo: alpine_3_20
-  subrepo: community
-  srcname: nix
-  binname: nix-zsh-completion
-  visiblename: nix-zsh-completion
-  version: 2.22.0
-  origversion: 2.22.0-r0
-  status: outdated
-  summary: Zsh completions for nix
-  maintainers:
-    - folliekazetani@protonmail.com
-  licenses:
-    - LGPL-2.1-or-later
-  vulnerable: true
-- repo: alpine_3_21
-  subrepo: community
-  srcname: nix
-  binname: nix
-  visiblename: nix
-  version: 2.23.3
-  origversion: 2.23.3-r2
-  status: outdated
-  summary: The purely functional package manager
-  maintainers:
-    - folliekazetani@protonmail.com
-  licenses:
-    - LGPL-2.1-or-later
-  vulnerable: true
-- repo: alpine_3_21
-  subrepo: community
-  srcname: nix
-  binname: nix-bash-completion
-  visiblename: nix-bash-completion
-  version: 2.23.3
-  origversion: 2.23.3-r2
-  status: outdated
-  summary: Bash completions for nix
-  maintainers:
-    - folliekazetani@protonmail.com
-  licenses:
-    - LGPL-2.1-or-later
-  vulnerable: true
-- repo: alpine_3_21
-  subrepo: community
-  srcname: nix
-  binname: nix-dev
-  visiblename: nix-dev
-  version: 2.23.3
-  origversion: 2.23.3-r2
-  status: outdated
-  summary: The purely functional package manager (development files)
-  maintainers:
-    - folliekazetani@protonmail.com
-  licenses:
-    - LGPL-2.1-or-later
-  vulnerable: true
-- repo: alpine_3_21
-  subrepo: community
-  srcname: nix
-  binname: nix-doc
-  visiblename: nix-doc
-  version: 2.23.3
-  origversion: 2.23.3-r2
-  status: outdated
-  summary: The purely functional package manager (documentation)
-  maintainers:
-    - folliekazetani@protonmail.com
-  licenses:
-    - LGPL-2.1-or-later
-  vulnerable: true
-- repo: alpine_3_21
-  subrepo: community
-  srcname: nix
-  binname: nix-fish-completion
-  visiblename: nix-fish-completion
-  version: 2.23.3
-  origversion: 2.23.3-r2
-  status: outdated
-  summary: Fish completions for nix
-  maintainers:
-    - folliekazetani@protonmail.com
-  licenses:
-    - LGPL-2.1-or-later
-  vulnerable: true
-- repo: alpine_3_21
-  subrepo: community
-  srcname: nix
-  binname: nix-manual
-  visiblename: nix-manual
-  version: 2.23.3
-  origversion: 2.23.3-r2
-  status: outdated
-  summary: The purely functional package manager (HTML manual)
-  maintainers:
-    - folliekazetani@protonmail.com
-  licenses:
-    - LGPL-2.1-or-later
-  vulnerable: true
-- repo: alpine_3_21
-  subrepo: community
-  srcname: nix
-  binname: nix-openrc
-  visiblename: nix-openrc
-  version: 2.23.3
-  origversion: 2.23.3-r2
-  status: outdated
-  summary: The purely functional package manager (OpenRC init scripts)
-  maintainers:
-    - folliekazetani@protonmail.com
-  licenses:
-    - LGPL-2.1-or-later
-  vulnerable: true
-- repo: alpine_3_21
-  subrepo: community
-  srcname: nix
-  binname: nix-zsh-completion
-  visiblename: nix-zsh-completion
-  version: 2.23.3
-  origversion: 2.23.3-r2
-  status: outdated
-  summary: Zsh completions for nix
-  maintainers:
-    - folliekazetani@protonmail.com
-  licenses:
-    - LGPL-2.1-or-later
-  vulnerable: true
-- repo: alpine_3_22
-  subrepo: community
-  srcname: nix
-  binname: nix
-  visiblename: nix
-  version: 2.28.3
-  origversion: 2.28.3-r1
-  status: outdated
-  summary: The purely functional package manager
-  maintainers:
-    - folliekazetani@protonmail.com
-  licenses:
-    - LGPL-2.1-or-later
-  vulnerable: true
-- repo: alpine_3_22
-  subrepo: community
-  srcname: nix
-  binname: nix-bash-completion
-  visiblename: nix-bash-completion
-  version: 2.28.3
-  origversion: 2.28.3-r1
-  status: outdated
-  summary: Bash completions for nix
-  maintainers:
-    - folliekazetani@protonmail.com
-  licenses:
-    - LGPL-2.1-or-later
-  vulnerable: true
-- repo: alpine_3_22
-  subrepo: community
-  srcname: nix
-  binname: nix-dev
-  visiblename: nix-dev
-  version: 2.28.3
-  origversion: 2.28.3-r1
-  status: outdated
-  summary: The purely functional package manager (development files)
-  maintainers:
-    - folliekazetani@protonmail.com
-  licenses:
-    - LGPL-2.1-or-later
-  vulnerable: true
-- repo: alpine_3_22
-  subrepo: community
-  srcname: nix
-  binname: nix-doc
-  visiblename: nix-doc
-  version: 2.28.3
-  origversion: 2.28.3-r1
-  status: outdated
-  summary: The purely functional package manager (documentation)
-  maintainers:
-    - folliekazetani@protonmail.com
-  licenses:
-    - LGPL-2.1-or-later
-  vulnerable: true
-- repo: alpine_3_22
-  subrepo: community
-  srcname: nix
-  binname: nix-fish-completion
-  visiblename: nix-fish-completion
-  version: 2.28.3
-  origversion: 2.28.3-r1
-  status: outdated
-  summary: Fish completions for nix
-  maintainers:
-    - folliekazetani@protonmail.com
-  licenses:
-    - LGPL-2.1-or-later
-  vulnerable: true
-- repo: alpine_3_22
-  subrepo: community
-  srcname: nix
-  binname: nix-manual
-  visiblename: nix-manual
-  version: 2.28.3
-  origversion: 2.28.3-r1
-  status: outdated
-  summary: The purely functional package manager (HTML manual)
-  maintainers:
-    - folliekazetani@protonmail.com
-  licenses:
-    - LGPL-2.1-or-later
-  vulnerable: true
-- repo: alpine_3_22
-  subrepo: community
-  srcname: nix
-  binname: nix-openrc
-  visiblename: nix-openrc
-  version: 2.28.3
-  origversion: 2.28.3-r1
-  status: outdated
-  summary: The purely functional package manager (OpenRC init scripts)
   maintainers:
     - folliekazetani@protonmail.com
   licenses:
@@ -2083,6 +1947,230 @@
     - thomas@koch.ro
   categories:
     - misc
+  vulnerable: true
+- repo: alpine_3_20
+  subrepo: community
+  srcname: nix
+  binname: nix-zsh-completion
+  visiblename: nix-zsh-completion
+  version: 2.22.0
+  origversion: 2.22.0-r0
+  status: outdated
+  summary: Zsh completions for nix
+  maintainers:
+    - folliekazetani@protonmail.com
+  licenses:
+    - LGPL-2.1-or-later
+  vulnerable: true
+- repo: alpine_3_21
+  subrepo: community
+  srcname: nix
+  binname: nix
+  visiblename: nix
+  version: 2.23.3
+  origversion: 2.23.3-r2
+  status: outdated
+  summary: The purely functional package manager
+  maintainers:
+    - folliekazetani@protonmail.com
+  licenses:
+    - LGPL-2.1-or-later
+  vulnerable: true
+- repo: alpine_3_21
+  subrepo: community
+  srcname: nix
+  binname: nix-bash-completion
+  visiblename: nix-bash-completion
+  version: 2.23.3
+  origversion: 2.23.3-r2
+  status: outdated
+  summary: Bash completions for nix
+  maintainers:
+    - folliekazetani@protonmail.com
+  licenses:
+    - LGPL-2.1-or-later
+  vulnerable: true
+- repo: alpine_3_21
+  subrepo: community
+  srcname: nix
+  binname: nix-dev
+  visiblename: nix-dev
+  version: 2.23.3
+  origversion: 2.23.3-r2
+  status: outdated
+  summary: The purely functional package manager (development files)
+  maintainers:
+    - folliekazetani@protonmail.com
+  licenses:
+    - LGPL-2.1-or-later
+  vulnerable: true
+- repo: alpine_3_21
+  subrepo: community
+  srcname: nix
+  binname: nix-doc
+  visiblename: nix-doc
+  version: 2.23.3
+  origversion: 2.23.3-r2
+  status: outdated
+  summary: The purely functional package manager (documentation)
+  maintainers:
+    - folliekazetani@protonmail.com
+  licenses:
+    - LGPL-2.1-or-later
+  vulnerable: true
+- repo: alpine_3_21
+  subrepo: community
+  srcname: nix
+  binname: nix-fish-completion
+  visiblename: nix-fish-completion
+  version: 2.23.3
+  origversion: 2.23.3-r2
+  status: outdated
+  summary: Fish completions for nix
+  maintainers:
+    - folliekazetani@protonmail.com
+  licenses:
+    - LGPL-2.1-or-later
+  vulnerable: true
+- repo: alpine_3_21
+  subrepo: community
+  srcname: nix
+  binname: nix-manual
+  visiblename: nix-manual
+  version: 2.23.3
+  origversion: 2.23.3-r2
+  status: outdated
+  summary: The purely functional package manager (HTML manual)
+  maintainers:
+    - folliekazetani@protonmail.com
+  licenses:
+    - LGPL-2.1-or-later
+  vulnerable: true
+- repo: alpine_3_21
+  subrepo: community
+  srcname: nix
+  binname: nix-openrc
+  visiblename: nix-openrc
+  version: 2.23.3
+  origversion: 2.23.3-r2
+  status: outdated
+  summary: The purely functional package manager (OpenRC init scripts)
+  maintainers:
+    - folliekazetani@protonmail.com
+  licenses:
+    - LGPL-2.1-or-later
+  vulnerable: true
+- repo: alpine_3_21
+  subrepo: community
+  srcname: nix
+  binname: nix-zsh-completion
+  visiblename: nix-zsh-completion
+  version: 2.23.3
+  origversion: 2.23.3-r2
+  status: outdated
+  summary: Zsh completions for nix
+  maintainers:
+    - folliekazetani@protonmail.com
+  licenses:
+    - LGPL-2.1-or-later
+  vulnerable: true
+- repo: alpine_3_22
+  subrepo: community
+  srcname: nix
+  binname: nix
+  visiblename: nix
+  version: 2.28.3
+  origversion: 2.28.3-r1
+  status: outdated
+  summary: The purely functional package manager
+  maintainers:
+    - folliekazetani@protonmail.com
+  licenses:
+    - LGPL-2.1-or-later
+  vulnerable: true
+- repo: alpine_3_22
+  subrepo: community
+  srcname: nix
+  binname: nix-bash-completion
+  visiblename: nix-bash-completion
+  version: 2.28.3
+  origversion: 2.28.3-r1
+  status: outdated
+  summary: Bash completions for nix
+  maintainers:
+    - folliekazetani@protonmail.com
+  licenses:
+    - LGPL-2.1-or-later
+  vulnerable: true
+- repo: alpine_3_22
+  subrepo: community
+  srcname: nix
+  binname: nix-dev
+  visiblename: nix-dev
+  version: 2.28.3
+  origversion: 2.28.3-r1
+  status: outdated
+  summary: The purely functional package manager (development files)
+  maintainers:
+    - folliekazetani@protonmail.com
+  licenses:
+    - LGPL-2.1-or-later
+  vulnerable: true
+- repo: alpine_3_22
+  subrepo: community
+  srcname: nix
+  binname: nix-doc
+  visiblename: nix-doc
+  version: 2.28.3
+  origversion: 2.28.3-r1
+  status: outdated
+  summary: The purely functional package manager (documentation)
+  maintainers:
+    - folliekazetani@protonmail.com
+  licenses:
+    - LGPL-2.1-or-later
+  vulnerable: true
+- repo: alpine_3_22
+  subrepo: community
+  srcname: nix
+  binname: nix-fish-completion
+  visiblename: nix-fish-completion
+  version: 2.28.3
+  origversion: 2.28.3-r1
+  status: outdated
+  summary: Fish completions for nix
+  maintainers:
+    - folliekazetani@protonmail.com
+  licenses:
+    - LGPL-2.1-or-later
+  vulnerable: true
+- repo: alpine_3_22
+  subrepo: community
+  srcname: nix
+  binname: nix-manual
+  visiblename: nix-manual
+  version: 2.28.3
+  origversion: 2.28.3-r1
+  status: outdated
+  summary: The purely functional package manager (HTML manual)
+  maintainers:
+    - folliekazetani@protonmail.com
+  licenses:
+    - LGPL-2.1-or-later
+  vulnerable: true
+- repo: alpine_3_22
+  subrepo: community
+  srcname: nix
+  binname: nix-openrc
+  visiblename: nix-openrc
+  version: 2.28.3
+  origversion: 2.28.3-r1
+  status: outdated
+  summary: The purely functional package manager (OpenRC init scripts)
+  maintainers:
+    - folliekazetani@protonmail.com
+  licenses:
+    - LGPL-2.1-or-later
   vulnerable: true
 - repo: alpine_3_22
   subrepo: community
@@ -2111,21 +2199,6 @@
     - folliekazetani@protonmail.com
   licenses:
     - LGPL-2.1-or-later
-  vulnerable: true
-- repo: liguros_stable
-  srcname: sys-apps/nix
-  visiblename: sys-apps/nix
-  version: 2.31.1
-  origversion: null
-  status: outdated
-  summary: A purely functional package manager
-  maintainers:
-    - dev@liguros.net
-    - slyich@gmail.com
-  licenses:
-    - LGPL-2.1
-  categories:
-    - sys-apps
   vulnerable: true
 - repo: debian_11
   subrepo: bullseye/main
@@ -2172,19 +2245,6 @@
   categories:
     - misc
   vulnerable: true
-- repo: exherbo
-  subrepo: CleverCloud
-  srcname: sys-apps/nix
-  visiblename: sys-apps/nix
-  version: 2.5.1
-  origversion: 2.5.1-r2
-  status: outdated
-  summary: Nix is a powerful package manager for Linux and other Unix systems that makes package management reliable and reproducible
-  maintainers:
-    - fallback-mnt-exherbo@repology
-  categories:
-    - sys-apps
-  vulnerable: true
 - repo: fedora_41
   subrepo: updates
   srcname: nix
@@ -2207,6 +2267,34 @@
     - LGPL-2.1-or-later
   categories:
     - Unspecified
+  vulnerable: true
+- repo: freebsd
+  srcname: sysutils/nix
+  binname: nix
+  visiblename: sysutils/nix
+  version: 2.32.4
+  origversion: 2.32.4_7
+  status: outdated
+  summary: Purely functional package manager
+  maintainers:
+    - ashish@freebsd.org
+  categories:
+    - sysutils
+  vulnerable: true
+- repo: liguros_stable
+  srcname: sys-apps/nix
+  visiblename: sys-apps/nix
+  version: 2.31.1
+  origversion: null
+  status: outdated
+  summary: A purely functional package manager
+  maintainers:
+    - dev@liguros.net
+    - slyich@gmail.com
+  licenses:
+    - LGPL-2.1
+  categories:
+    - sys-apps
   vulnerable: true
 - repo: liguros_stable
   srcname: sys-apps/nix
@@ -2543,21 +2631,6 @@
   categories:
     - nixVersions
   vulnerable: true
-- repo: ubuntu_24_04
-  subrepo: noble/universe
-  srcname: nix
-  binnames:
-    - nix-bin
-    - nix-setup-systemd
-  visiblename: nix
-  version: 2.18.1
-  origversion: 2.18.1+dfsg-1ubuntu5
-  status: outdated
-  maintainers:
-    - ubuntu-devel-discuss@lists.ubuntu.com
-  categories:
-    - universe/misc
-  vulnerable: true
 - repo: nix_stable_24_11
   srcname: nixVersions.nix_2_26
   visiblename: nix
@@ -2656,21 +2729,6 @@
   categories:
     - nixVersions
   vulnerable: true
-- repo: ubuntu_25_10
-  subrepo: questing/universe
-  srcname: nix
-  binnames:
-    - nix-bin
-    - nix-setup-systemd
-  visiblename: nix
-  version: 2.26.3
-  origversion: 2.26.3+dfsg-1ubuntu4
-  status: outdated
-  maintainers:
-    - ubuntu-devel-discuss@lists.ubuntu.com
-  categories:
-    - universe/misc
-  vulnerable: true
 - repo: nix_stable_25_05
   srcname: nixVersions.nix_2_26
   visiblename: nix
@@ -2711,6 +2769,21 @@
   categories:
     - nixVersions
   vulnerable: true
+- repo: parrot
+  subrepo: parrot-updates/main
+  srcname: nix
+  binnames:
+    - nix-bin
+    - nix-setup-systemd
+  visiblename: nix
+  version: 2.26.3
+  origversion: 2.26.3+dfsg-1
+  status: outdated
+  maintainers:
+    - jljusten@debian.org
+  categories:
+    - misc
+  vulnerable: true
 - repo: nix_stable_25_05
   srcname: nixVersions.nix_2_30
   visiblename: nix
@@ -2731,6 +2804,21 @@
   categories:
     - nixVersions
   vulnerable: true
+- repo: ubuntu_24_04
+  subrepo: noble/universe
+  srcname: nix
+  binnames:
+    - nix-bin
+    - nix-setup-systemd
+  visiblename: nix
+  version: 2.18.1
+  origversion: 2.18.1+dfsg-1ubuntu5
+  status: outdated
+  maintainers:
+    - ubuntu-devel-discuss@lists.ubuntu.com
+  categories:
+    - universe/misc
+  vulnerable: true
 - repo: ubuntu_25_04
   subrepo: plucky/universe
   srcname: nix
@@ -2743,21 +2831,6 @@
   status: outdated
   maintainers:
     - ubuntu-devel-discuss@lists.ubuntu.com
-  categories:
-    - universe/misc
-  vulnerable: true
-- repo: ubuntu_26_04
-  subrepo: resolute/universe
-  srcname: nix
-  binnames:
-    - nix-bin
-    - nix-setup-systemd
-  visiblename: nix
-  version: 2.34.3
-  origversion: 2.34.3+dfsg-1
-  status: outdated
-  maintainers:
-    - jljusten@debian.org
   categories:
     - universe/misc
   vulnerable: true
@@ -2776,130 +2849,33 @@
   categories:
     - misc
   vulnerable: true
-- repo: parrot
-  subrepo: parrot/main
+- repo: ubuntu_25_10
+  subrepo: questing/universe
   srcname: nix
   binnames:
     - nix-bin
     - nix-setup-systemd
   visiblename: nix
   version: 2.26.3
-  origversion: 2.26.3+dfsg-1
+  origversion: 2.26.3+dfsg-1ubuntu4
+  status: outdated
+  maintainers:
+    - ubuntu-devel-discuss@lists.ubuntu.com
+  categories:
+    - universe/misc
+  vulnerable: true
+- repo: ubuntu_26_04
+  subrepo: resolute/universe
+  srcname: nix
+  binnames:
+    - nix-bin
+    - nix-setup-systemd
+  visiblename: nix
+  version: 2.34.3
+  origversion: 2.34.3+dfsg-1
   status: outdated
   maintainers:
     - jljusten@debian.org
-  categories:
-    - misc
-  vulnerable: true
-- repo: parrot
-  subrepo: parrot-updates/main
-  srcname: nix
-  binnames:
-    - nix-bin
-    - nix-setup-systemd
-  visiblename: nix
-  version: 2.26.3
-  origversion: 2.26.3+dfsg-1
-  status: outdated
-  maintainers:
-    - jljusten@debian.org
-  categories:
-    - misc
-  vulnerable: true
-- repo: pureos_byzantium
-  subrepo: byzantium/main
-  srcname: nix
-  binnames:
-    - nix-bin
-    - nix-setup-systemd
-  visiblename: nix
-  version: 2.3.7
-  origversion: 2.3.7+dfsg1-1
-  status: outdated
-  maintainers:
-    - thomas@koch.ro
-  categories:
-    - devel
-  vulnerable: true
-- repo: pureos_landing
-  subrepo: landing/main
-  srcname: nix
-  binnames:
-    - nix-bin
-    - nix-setup-systemd
-  visiblename: nix
-  version: 2.26.3
-  origversion: 2.26.3+dfsg-1
-  status: outdated
-  maintainers:
-    - jljusten@debian.org
-  categories:
-    - devel
-  vulnerable: true
-- repo: raspbian_oldstable
-  subrepo: main
-  srcname: nix
-  binnames:
-    - nix-bin
-    - nix-setup-systemd
-  visiblename: nix
-  version: 2.8.0
-  origversion: 2.8.0-1.1
-  status: outdated
-  maintainers:
-    - thomas@koch.ro
-  categories:
-    - misc
-  vulnerable: true
-- repo: raspbian_stable
-  subrepo: main
-  srcname: nix
-  binnames:
-    - nix-bin
-    - nix-setup-systemd
-  visiblename: nix
-  version: 2.26.3
-  origversion: 2.26.3+dfsg-1
-  status: outdated
-  maintainers:
-    - jljusten@debian.org
-  categories:
-    - misc
-  vulnerable: true
-- repo: slackbuilds
-  srcname: system/nix
-  visiblename: system/nix
-  version: 2.17.2
-  origversion: null
-  status: outdated
-  maintainers:
-    - pouria.rz@outlook.com
-  categories:
-    - system
-  vulnerable: true
-- repo: spack
-  srcname: nix
-  visiblename: nix
-  version: 2.3.15
-  origversion: null
-  status: outdated
-  maintainers:
-    - charmoniumq@spack
-  licenses:
-    - LGPL-2.1-or-later
-  vulnerable: true
-- repo: ubuntu_22_04
-  subrepo: jammy/universe
-  srcname: nix
-  binnames:
-    - nix-bin
-    - nix-setup-systemd
-  visiblename: nix
-  version: 2.6.0
-  origversion: 2.6.0+dfsg-3
-  status: outdated
-  maintainers:
-    - thomas@koch.ro
   categories:
     - universe/misc
   vulnerable: true
