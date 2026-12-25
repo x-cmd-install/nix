@@ -12,77 +12,20 @@
     - jljusten@debian.org
   categories:
     - misc
-- repo: stalix
-  srcname: bin/nix/unwrap
-  binname: bin/nix
-  visiblename: bin/nix
+- repo: liguros_develop
+  srcname: sys-apps/nix
+  visiblename: sys-apps/nix
   version: 2.36.1
   origversion: null
   status: newest
-  maintainers:
-    - anton@samokhvalov.xyz
-  categories:
-    - bin
-- repo: stalix_dev
-  srcname: bin/nix/unwrap
-  binname: bin/nix
-  visiblename: bin/nix
-  version: 2.36.1
-  origversion: null
-  status: newest
-  maintainers:
-    - anton@samokhvalov.xyz
-  categories:
-    - bin
-- repo: debian_14
-  subrepo: forky/main
-  srcname: nix
-  binnames:
-    - nix-bin
-    - nix-setup-systemd
-  visiblename: nix
-  version: 2.35.4
-  origversion: 2.35.4+dfsg-1
-  status: outdated
-  maintainers:
-    - jljusten@debian.org
-  categories:
-    - misc
-- repo: arch
-  subrepo: extra
-  srcname: nix
-  binname: nix
-  visiblename: nix
-  version: 2.36.1
-  origversion: 2.36.1-1
-  status: newest
-  summary: A purely functional package manager
-  licenses:
-    - LGPL-2.1-only
-- repo: aur
-  srcname: nix-git
-  binname: nix-git
-  visiblename: nix-git
-  version: 2.2.r15648.gccba158
-  origversion: 2.2.r15648.gccba158-1
-  status: rolling
   summary: A purely functional package manager
   maintainers:
-    - alerque@aur
+    - dev@liguros.net
+    - slyich@gmail.com
   licenses:
-    - LGPL-2.1-only
-- repo: aur
-  srcname: nix-git
-  binname: perl-nix-git
-  visiblename: perl-nix-git
-  version: 2.2.r15648.gccba158
-  origversion: 2.2.r15648.gccba158-1
-  status: rolling
-  summary: A purely functional package manager (Perl bindings)
-  maintainers:
-    - alerque@aur
-  licenses:
-    - LGPL-2.1-only
+    - LGPL-2.1
+  categories:
+    - sys-apps
 - repo: alpine_3_23
   subrepo: community
   srcname: nix
@@ -122,6 +65,17 @@
     - folliekazetani@protonmail.com
   licenses:
     - LGPL-2.1-or-later
+- repo: stalix
+  srcname: bin/nix/unwrap
+  binname: bin/nix
+  visiblename: bin/nix
+  version: 2.36.1
+  origversion: null
+  status: newest
+  maintainers:
+    - anton@samokhvalov.xyz
+  categories:
+    - bin
 - repo: alpine_3_23
   subrepo: community
   srcname: nix
@@ -252,6 +206,17 @@
     - folliekazetani@protonmail.com
   licenses:
     - LGPL-2.1-or-later
+- repo: stalix_dev
+  srcname: bin/nix/unwrap
+  binname: bin/nix
+  visiblename: bin/nix
+  version: 2.36.1
+  origversion: null
+  status: newest
+  maintainers:
+    - anton@samokhvalov.xyz
+  categories:
+    - bin
 - repo: alpine_3_24
   subrepo: community
   srcname: nix
@@ -558,6 +523,55 @@
     - LGPLv2+
   categories:
     - System/Configuration/Packaging
+- repo: arch
+  subrepo: extra
+  srcname: nix
+  binname: nix
+  visiblename: nix
+  version: 2.36.1
+  origversion: 2.36.1-2
+  status: newest
+  summary: A purely functional package manager
+  licenses:
+    - LGPL-2.1-only
+- repo: aur
+  srcname: nix-git
+  binname: nix-git
+  visiblename: nix-git
+  version: 2.2.r15648.gccba158
+  origversion: 2.2.r15648.gccba158-1
+  status: rolling
+  summary: A purely functional package manager
+  maintainers:
+    - alerque@aur
+  licenses:
+    - LGPL-2.1-only
+- repo: aur
+  srcname: nix-git
+  binname: perl-nix-git
+  visiblename: perl-nix-git
+  version: 2.2.r15648.gccba158
+  origversion: 2.2.r15648.gccba158-1
+  status: rolling
+  summary: A purely functional package manager (Perl bindings)
+  maintainers:
+    - alerque@aur
+  licenses:
+    - LGPL-2.1-only
+- repo: debian_14
+  subrepo: forky/main
+  srcname: nix
+  binnames:
+    - nix-bin
+    - nix-setup-systemd
+  visiblename: nix
+  version: 2.35.4
+  origversion: 2.35.4+dfsg-1
+  status: outdated
+  maintainers:
+    - jljusten@debian.org
+  categories:
+    - misc
 - repo: debian_unstable
   subrepo: sid/main
   srcname: nix
@@ -654,28 +668,6 @@
   categories:
     - Unspecified
 - repo: fedora_44
-  subrepo: updates
-  srcname: nix
-  binnames:
-    - nix
-    - nix-core
-    - nix-daemon
-    - nix-devel
-    - nix-doc
-    - nix-filesystem
-    - nix-legacy
-    - nix-libs
-    - nix-system
-  visiblename: nix
-  version: 2.35.6
-  origversion: 2.35.6-1.fc44
-  status: outdated
-  summary: A purely functional package manager
-  licenses:
-    - LGPL-2.1-or-later
-  categories:
-    - Unspecified
-- repo: fedora_44
   subrepo: release
   srcname: nix
   binnames:
@@ -697,8 +689,8 @@
     - LGPL-2.1-or-later
   categories:
     - Unspecified
-- repo: fedora_45
-  subrepo: release
+- repo: fedora_44
+  subrepo: updates
   srcname: nix
   binnames:
     - nix
@@ -711,9 +703,9 @@
     - nix-libs
     - nix-system
   visiblename: nix
-  version: 2.35.2
-  origversion: 2.35.2-1.fc45
-  status: legacy
+  version: 2.35.6
+  origversion: 2.35.6-1.fc44
+  status: outdated
   summary: A purely functional package manager
   licenses:
     - LGPL-2.1-or-later
@@ -736,6 +728,28 @@
   version: 2.35.6
   origversion: 2.35.6-1.fc45
   status: outdated
+  summary: A purely functional package manager
+  licenses:
+    - LGPL-2.1-or-later
+  categories:
+    - Unspecified
+- repo: fedora_45
+  subrepo: release
+  srcname: nix
+  binnames:
+    - nix
+    - nix-core
+    - nix-daemon
+    - nix-devel
+    - nix-doc
+    - nix-filesystem
+    - nix-legacy
+    - nix-libs
+    - nix-system
+  visiblename: nix
+  version: 2.35.2
+  origversion: 2.35.2-1.fc45
+  status: legacy
   summary: A purely functional package manager
   licenses:
     - LGPL-2.1-or-later
@@ -788,20 +802,6 @@
 - repo: liguros_develop
   srcname: sys-apps/nix
   visiblename: sys-apps/nix
-  version: 2.36.1
-  origversion: null
-  status: newest
-  summary: A purely functional package manager
-  maintainers:
-    - dev@liguros.net
-    - slyich@gmail.com
-  licenses:
-    - LGPL-2.1
-  categories:
-    - sys-apps
-- repo: liguros_develop
-  srcname: sys-apps/nix
-  visiblename: sys-apps/nix
   version: 2.36.0
   origversion: null
   status: legacy
@@ -841,7 +841,7 @@
   binname: nix
   visiblename: nix
   version: 2.36.1
-  origversion: 2.36.1-1
+  origversion: 2.36.1-2
   status: newest
   summary: A purely functional package manager
   licenses:
@@ -1192,6 +1192,27 @@
     - LGPL-2.1-or-later
   categories:
     - nixVersions
+- repo: opensuse_tumbleweed
+  subrepo: src-oss
+  srcname: nix
+  binnames:
+    - nix
+    - nix-debuginfo
+    - nix-debugsource
+    - nix-devel
+    - nix-bash-completion
+    - nix-zsh-completion
+    - nix-fish-completion
+    - nix-tests
+  visiblename: nix
+  version: 2.36.1
+  origversion: 2.36.1-1.1
+  status: newest
+  summary: The purely functional package manager
+  licenses:
+    - LGPL-2.1-only
+  categories:
+    - Unspecified
 - repo: nix_stable_26_05
   srcname: nixVersions.latest
   visiblename: nix
@@ -1664,26 +1685,6 @@
     - LGPL-2.1-or-later
   categories:
     - nixVersions
-- repo: opensuse_tumbleweed
-  subrepo: src-oss
-  srcname: nix
-  binnames:
-    - nix
-    - nix-debuginfo
-    - nix-debugsource
-    - nix-devel
-    - nix-bash-completion
-    - nix-zsh-completion
-    - nix-fish-completion
-  visiblename: nix
-  version: 2.35.6
-  origversion: 2.35.6-1.2
-  status: outdated
-  summary: The purely functional package manager
-  licenses:
-    - LGPL-2.1-only
-  categories:
-    - Unspecified
 - repo: ubuntu_26_10
   subrepo: stonking/universe
   srcname: nix
@@ -1712,6 +1713,30 @@
     - jljusten@debian.org
   categories:
     - universe/misc
+- repo: vaur
+  srcname: nix-git
+  binname: perl-nix-git
+  visiblename: perl-nix-git
+  version: 2.2.r15648.gccba158
+  origversion: 2.2.r15648.gccba158-1
+  status: rolling
+  summary: A purely functional package manager (Perl bindings)
+  maintainers:
+    - alerque@aur
+  licenses:
+    - LGPL-2.1-only
+- repo: vaur
+  srcname: nix-git
+  binname: nix-git
+  visiblename: nix-git
+  version: 2.2.r15648.gccba158
+  origversion: 2.2.r15648.gccba158-1
+  status: rolling
+  summary: A purely functional package manager
+  maintainers:
+    - alerque@aur
+  licenses:
+    - LGPL-2.1-only
 - repo: void_x86_64
   subrepo: x86_64
   srcname: nix
@@ -1725,15 +1750,6 @@
     - orphan@voidlinux.org
   licenses:
     - LGPL-2.1-or-later
-- repo: wikidata
-  srcname: Q7041957
-  visiblename: Nix
-  version: 2.36.0
-  origversion: null
-  status: outdated
-  summary: cross-platform package manager
-  licenses:
-    - GNU Lesser General Public License, version 2.1
 - repo: pureos_byzantium
   subrepo: byzantium/main
   srcname: nix
@@ -1808,49 +1824,6 @@
 - repo: alpine_3_20
   subrepo: community
   srcname: nix
-  binname: nix-manual
-  visiblename: nix-manual
-  version: 2.22.0
-  origversion: 2.22.0-r0
-  status: outdated
-  summary: The purely functional package manager (HTML manual)
-  maintainers:
-    - folliekazetani@protonmail.com
-  licenses:
-    - LGPL-2.1-or-later
-  vulnerable: true
-- repo: alpine_3_20
-  subrepo: community
-  srcname: nix
-  binname: nix-openrc
-  visiblename: nix-openrc
-  version: 2.22.0
-  origversion: 2.22.0-r0
-  status: outdated
-  summary: The purely functional package manager (OpenRC init scripts)
-  maintainers:
-    - folliekazetani@protonmail.com
-  licenses:
-    - LGPL-2.1-or-later
-  vulnerable: true
-- repo: ubuntu_22_04
-  subrepo: jammy/universe
-  srcname: nix
-  binnames:
-    - nix-bin
-    - nix-setup-systemd
-  visiblename: nix
-  version: 2.6.0
-  origversion: 2.6.0+dfsg-3
-  status: outdated
-  maintainers:
-    - thomas@koch.ro
-  categories:
-    - universe/misc
-  vulnerable: true
-- repo: alpine_3_20
-  subrepo: community
-  srcname: nix
   binname: nix
   visiblename: nix
   version: 2.22.0
@@ -1875,21 +1848,6 @@
     - folliekazetani@protonmail.com
   licenses:
     - LGPL-2.1-or-later
-  vulnerable: true
-- repo: parrot
-  subrepo: parrot/main
-  srcname: nix
-  binnames:
-    - nix-bin
-    - nix-setup-systemd
-  visiblename: nix
-  version: 2.26.3
-  origversion: 2.26.3+dfsg-1
-  status: outdated
-  maintainers:
-    - jljusten@debian.org
-  categories:
-    - misc
   vulnerable: true
 - repo: alpine_3_20
   subrepo: community
@@ -1933,20 +1891,33 @@
   licenses:
     - LGPL-2.1-or-later
   vulnerable: true
-- repo: devuan_4_0
-  subrepo: chimaera/main
+- repo: alpine_3_20
+  subrepo: community
   srcname: nix
-  binnames:
-    - nix-bin
-    - nix-setup-systemd
-  visiblename: nix
-  version: 2.3.7
-  origversion: 2.3.7+dfsg1-1
+  binname: nix-manual
+  visiblename: nix-manual
+  version: 2.22.0
+  origversion: 2.22.0-r0
   status: outdated
+  summary: The purely functional package manager (HTML manual)
   maintainers:
-    - thomas@koch.ro
-  categories:
-    - misc
+    - folliekazetani@protonmail.com
+  licenses:
+    - LGPL-2.1-or-later
+  vulnerable: true
+- repo: alpine_3_20
+  subrepo: community
+  srcname: nix
+  binname: nix-openrc
+  visiblename: nix-openrc
+  version: 2.22.0
+  origversion: 2.22.0-r0
+  status: outdated
+  summary: The purely functional package manager (OpenRC init scripts)
+  maintainers:
+    - folliekazetani@protonmail.com
+  licenses:
+    - LGPL-2.1-or-later
   vulnerable: true
 - repo: alpine_3_20
   subrepo: community
@@ -2200,6 +2171,21 @@
   licenses:
     - LGPL-2.1-or-later
   vulnerable: true
+- repo: ubuntu_22_04
+  subrepo: jammy/universe
+  srcname: nix
+  binnames:
+    - nix-bin
+    - nix-setup-systemd
+  visiblename: nix
+  version: 2.6.0
+  origversion: 2.6.0+dfsg-3
+  status: outdated
+  maintainers:
+    - thomas@koch.ro
+  categories:
+    - universe/misc
+  vulnerable: true
 - repo: debian_11
   subrepo: bullseye/main
   srcname: nix
@@ -2242,6 +2228,21 @@
   status: outdated
   maintainers:
     - jljusten@debian.org
+  categories:
+    - misc
+  vulnerable: true
+- repo: devuan_4_0
+  subrepo: chimaera/main
+  srcname: nix
+  binnames:
+    - nix-bin
+    - nix-setup-systemd
+  visiblename: nix
+  version: 2.3.7
+  origversion: 2.3.7+dfsg1-1
+  status: outdated
+  maintainers:
+    - thomas@koch.ro
   categories:
     - misc
   vulnerable: true
@@ -2769,21 +2770,6 @@
   categories:
     - nixVersions
   vulnerable: true
-- repo: parrot
-  subrepo: parrot-updates/main
-  srcname: nix
-  binnames:
-    - nix-bin
-    - nix-setup-systemd
-  visiblename: nix
-  version: 2.26.3
-  origversion: 2.26.3+dfsg-1
-  status: outdated
-  maintainers:
-    - jljusten@debian.org
-  categories:
-    - misc
-  vulnerable: true
 - repo: nix_stable_25_05
   srcname: nixVersions.nix_2_30
   visiblename: nix
@@ -2803,6 +2789,51 @@
     - LGPL-2.1-or-later
   categories:
     - nixVersions
+  vulnerable: true
+- repo: pardus_21
+  subrepo: main
+  srcname: nix
+  binnames:
+    - nix-bin
+    - nix-setup-systemd
+  visiblename: nix
+  version: 2.3.7
+  origversion: 2.3.7+dfsg1-1
+  status: outdated
+  maintainers:
+    - thomas@koch.ro
+  categories:
+    - misc
+  vulnerable: true
+- repo: parrot
+  subrepo: parrot/main
+  srcname: nix
+  binnames:
+    - nix-bin
+    - nix-setup-systemd
+  visiblename: nix
+  version: 2.26.3
+  origversion: 2.26.3+dfsg-1
+  status: outdated
+  maintainers:
+    - jljusten@debian.org
+  categories:
+    - misc
+  vulnerable: true
+- repo: parrot
+  subrepo: parrot-updates/main
+  srcname: nix
+  binnames:
+    - nix-bin
+    - nix-setup-systemd
+  visiblename: nix
+  version: 2.26.3
+  origversion: 2.26.3+dfsg-1
+  status: outdated
+  maintainers:
+    - jljusten@debian.org
+  categories:
+    - misc
   vulnerable: true
 - repo: ubuntu_24_04
   subrepo: noble/universe
@@ -2833,21 +2864,6 @@
     - ubuntu-devel-discuss@lists.ubuntu.com
   categories:
     - universe/misc
-  vulnerable: true
-- repo: pardus_21
-  subrepo: main
-  srcname: nix
-  binnames:
-    - nix-bin
-    - nix-setup-systemd
-  visiblename: nix
-  version: 2.3.7
-  origversion: 2.3.7+dfsg1-1
-  status: outdated
-  maintainers:
-    - thomas@koch.ro
-  categories:
-    - misc
   vulnerable: true
 - repo: ubuntu_25_10
   subrepo: questing/universe
