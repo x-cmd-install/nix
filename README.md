@@ -14,14 +14,14 @@ x install nix
 
 ## Code insight
 
-Total: **179,526** lines of code across **2169** files in the top 5 languages.
+Total: **179,535** lines of code across **2169** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Cpp | 107,234 | 11,218 | 19,725 | 530 |
-| CppHeader | 24,719 | 14,520 | 7,741 | 368 |
+| Cpp | 107,242 | 11,223 | 19,722 | 530 |
+| CppHeader | 24,720 | 14,526 | 7,742 | 368 |
 | Nix | 18,143 | 2,146 | 2,553 | 773 |
-| Sh | 13,645 | 3,196 | 4,028 | 302 |
+| Sh | 13,645 | 3,198 | 4,028 | 302 |
 | Json | 4,844 | 0 | 0 | 196 |
 
 ## OpenSSF Scorecard
@@ -42,22 +42,40 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 18,231 · **Forks**: 2,113 · **Open issues**: 7,424 · **Contributors**: 921
+- **Stars**: 18,237 · **Forks**: 2,114 · **Open issues**: 7,425 · **Contributors**: 921
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 7174 · **Open PRs**: 629 · **Closed issues**: 4959 · **Open issues**: 2465 · **Commits**: 25333
+- **Releases**: 0 · **Merged PRs**: 7175 · **Open PRs**: 633 · **Closed issues**: 4959 · **Open issues**: 2466 · **Commits**: 25339
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 0 | 95 | 46 | 3 | 29 | 271 |
-| last60d | 2026-10-25 | 0 | 192 | 83 | 16 | 62 | 599 |
-| 90d | 2026-09-25 | 0 | 274 | 130 | 33 | 83 | 815 |
-| last180d | 2026-06-27 | 0 | 519 | 194 | 79 | 148 | 1408 |
-| 360d | 2025-12-29 | 0 | 1217 | 347 | 192 | 273 | 2907 |
-| last720d | 2025-01-03 | 0 | 2936 | 456 | 518 | 587 | 6288 |
+| 30d | 2026-11-25 | 0 | 94 | 48 | 3 | 29 | 277 |
+| last60d | 2026-10-26 | 0 | 192 | 87 | 16 | 62 | 605 |
+| 90d | 2026-09-26 | 0 | 273 | 132 | 32 | 81 | 821 |
+| last180d | 2026-06-28 | 0 | 518 | 198 | 79 | 149 | 1414 |
+| 360d | 2025-12-30 | 0 | 1217 | 351 | 192 | 274 | 2913 |
+| last720d | 2025-01-04 | 0 | 2936 | 460 | 518 | 588 | 6294 |
+
+## Distribution status
+
+Reported by **177** distros on [repology.org](https://repology.org/project/nix). **11** are ✅ on the latest upstream release, **102** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `2.35.4` | ⚠️ outdated |
+| Debian 14 | `2.35.4` | ⚠️ outdated |
+| Debian 13 | `2.26.3` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `2.34.3` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `2.18.1` | ⚠️ outdated |
+| Arch | `2.36.1` | ✅ latest |
+| Fedora rawhide | `2.36.1` | ✅ latest |
+| Nix unstable | `2.35.6` | 🪦 legacy |
+| Void | `2.35.2` | ⚠️ outdated |
+| Alpine edge | `2.36.0` | ⚠️ outdated |
+| openSUSE Tumbleweed | `2.36.1` | ✅ latest |
 
 ## Improve this data
 
@@ -68,4 +86,4 @@ Install metadata for nix lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T07:14:15Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T07:26:45Z._
