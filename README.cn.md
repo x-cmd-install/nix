@@ -26,12 +26,12 @@ x install nix
 
 ## OpenSSF Scorecard 评分
 
-总评分: **6.4 / 10**
+总评分: **6.3 / 10**
 
 评分最低的几项:
 
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 - **Dangerous-Workflow** (0/10) — dangerous workflow patterns detected
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 
 ## 源代码
@@ -42,22 +42,22 @@ x install nix
 
 ## 流行度
 
-- **Star**: 18,251 · **Fork**: 2,120 · **开放 issue**: 7,430 · **贡献者**: 919
+- **Star**: 18,257 · **Fork**: 2,123 · **开放 issue**: 7,431 · **贡献者**: 919
 
 ## 累计统计
 
-- **发布数**: 0 · **已合并 PR**: 7193 · **开放 PR**: 641 · **已关闭 issue**: 4959 · **开放 issue**: 2471 · **提交数**: 25376
+- **发布数**: 0 · **已合并 PR**: 7193 · **开放 PR**: 641 · **已关闭 issue**: 4960 · **开放 issue**: 2471 · **提交数**: 25376
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 0 | 87 | 50 | 2 | 29 | 243 |
-| last60d | 2026-10-31 | 0 | 192 | 86 | 11 | 59 | 582 |
-| 90d | 2026-10-01 | 0 | 286 | 134 | 30 | 83 | 834 |
-| last180d | 2026-07-03 | 0 | 520 | 203 | 78 | 154 | 1412 |
-| 360d | 2026-01-04 | 0 | 1218 | 358 | 192 | 276 | 2911 |
-| last720d | 2025-01-09 | 0 | 2938 | 467 | 515 | 585 | 6301 |
+| 30d | 2026-12-01 | 0 | 86 | 48 | 1 | 28 | 243 |
+| last60d | 2026-11-01 | 0 | 186 | 85 | 10 | 59 | 582 |
+| 90d | 2026-10-02 | 0 | 285 | 133 | 28 | 80 | 834 |
+| last180d | 2026-07-04 | 0 | 520 | 203 | 79 | 154 | 1412 |
+| 360d | 2026-01-05 | 0 | 1215 | 357 | 193 | 276 | 2911 |
+| last720d | 2025-01-10 | 0 | 2899 | 466 | 515 | 584 | 6294 |
 
 ## 改进这些数据
 
@@ -68,4 +68,4 @@ nix 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索�
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261230.yml` · 2026-12-30T07:34:40Z._
+_数据快照: `data/card/261231.yml` · 2026-12-31T07:43:18Z._

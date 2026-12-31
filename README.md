@@ -26,12 +26,12 @@ Total: **179,951** lines of code across **2171** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **6.4 / 10**
+Overall score: **6.3 / 10**
 
 Lowest-scoring checks:
 
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 - **Dangerous-Workflow** (0/10) — dangerous workflow patterns detected
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 
 ## Source
@@ -42,22 +42,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 18,251 · **Forks**: 2,120 · **Open issues**: 7,430 · **Contributors**: 919
+- **Stars**: 18,257 · **Forks**: 2,123 · **Open issues**: 7,431 · **Contributors**: 919
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 7193 · **Open PRs**: 641 · **Closed issues**: 4959 · **Open issues**: 2471 · **Commits**: 25376
+- **Releases**: 0 · **Merged PRs**: 7193 · **Open PRs**: 641 · **Closed issues**: 4960 · **Open issues**: 2471 · **Commits**: 25376
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 0 | 87 | 50 | 2 | 29 | 243 |
-| last60d | 2026-10-31 | 0 | 192 | 86 | 11 | 59 | 582 |
-| 90d | 2026-10-01 | 0 | 286 | 134 | 30 | 83 | 834 |
-| last180d | 2026-07-03 | 0 | 520 | 203 | 78 | 154 | 1412 |
-| 360d | 2026-01-04 | 0 | 1218 | 358 | 192 | 276 | 2911 |
-| last720d | 2025-01-09 | 0 | 2938 | 467 | 515 | 585 | 6301 |
+| 30d | 2026-12-01 | 0 | 86 | 48 | 1 | 28 | 243 |
+| last60d | 2026-11-01 | 0 | 186 | 85 | 10 | 59 | 582 |
+| 90d | 2026-10-02 | 0 | 285 | 133 | 28 | 80 | 834 |
+| last180d | 2026-07-04 | 0 | 520 | 203 | 79 | 154 | 1412 |
+| 360d | 2026-01-05 | 0 | 1215 | 357 | 193 | 276 | 2911 |
+| last720d | 2025-01-10 | 0 | 2899 | 466 | 515 | 584 | 6294 |
 
 ## Improve this data
 
@@ -68,4 +68,4 @@ Install metadata for nix lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T07:34:39Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T07:43:16Z._
