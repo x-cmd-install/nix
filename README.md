@@ -18,8 +18,8 @@ Total: **179,951** lines of code across **2171** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Cpp | 107,597 | 11,266 | 19,794 | 531 |
-| CppHeader | 24,756 | 14,532 | 7,752 | 368 |
+| Cpp | 107,597 | 11,269 | 19,794 | 531 |
+| CppHeader | 24,756 | 14,542 | 7,752 | 368 |
 | Nix | 18,156 | 2,146 | 2,553 | 774 |
 | Sh | 13,656 | 3,198 | 4,031 | 302 |
 | Json | 4,844 | 0 | 0 | 196 |
@@ -42,22 +42,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 18,257 · **Forks**: 2,123 · **Open issues**: 7,431 · **Contributors**: 919
+- **Stars**: 18,266 · **Forks**: 2,123 · **Open issues**: 7,431 · **Contributors**: 919
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 7193 · **Open PRs**: 645 · **Closed issues**: 4960 · **Open issues**: 2471 · **Commits**: 25376
+- **Releases**: 0 · **Merged PRs**: 7196 · **Open PRs**: 644 · **Closed issues**: 4960 · **Open issues**: 2471 · **Commits**: 25379
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 0 | 84 | 52 | 1 | 28 | 243 |
-| last60d | 2026-11-02 | 0 | 184 | 87 | 10 | 58 | 582 |
-| 90d | 2026-10-03 | 0 | 282 | 137 | 27 | 79 | 834 |
-| last180d | 2026-07-05 | 0 | 514 | 207 | 79 | 152 | 1412 |
-| 360d | 2026-01-06 | 0 | 1210 | 351 | 193 | 276 | 2911 |
-| last720d | 2025-01-11 | 0 | 2897 | 470 | 514 | 584 | 6285 |
+| 30d | 2026-12-03 | 0 | 86 | 51 | 1 | 27 | 246 |
+| last60d | 2026-11-03 | 0 | 186 | 84 | 10 | 57 | 585 |
+| 90d | 2026-10-04 | 0 | 282 | 136 | 27 | 79 | 837 |
+| last180d | 2026-07-06 | 0 | 515 | 205 | 79 | 151 | 1415 |
+| 360d | 2026-01-07 | 0 | 1202 | 350 | 192 | 276 | 2914 |
+| last720d | 2025-01-12 | 0 | 2896 | 469 | 514 | 582 | 6284 |
 
 ## Improve this data
 
@@ -68,4 +68,4 @@ Install metadata for nix lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T07:43:53Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T07:18:19Z._
